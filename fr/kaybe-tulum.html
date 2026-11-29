@@ -8,7 +8,7 @@
   <link rel="canonical" href="https://www.bdrealty.mx/fr/kaybe-tulum.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="KAYBÉ, Tulum | À vendre | B&amp;D Realty">
-  <meta property="og:description" content="KAYBÉ est développé par Grupo Emerita, l’un des promoteurs résidentiels les plus crédibles du Mexique, et accueille le seul parc multisensoriel du pays : un environnement conçu sur mesure qui associe art, nature, son et lumière au sein du domaine. Les acheteurs choisissent entre macro-terrains et villas finies, ce qui leur donne la maîtrise totale du calendrier et du design. Les équipements sont nombreux : piscine semi-olympique, courts de padel, spa, club-house des résidents et corridors verts aménagés. L’architecture en pierre naturelle et aux formes organiques s’intègre parfaitement à la jungle. Grupo Emerita tient ses promesses. Dans un corridor où c’est l’exception, c’est le point le plus important de la liste.">
+  <meta property="og:description" content="KAYBÉ est développé par Grupo Emerita, l’un des promoteurs résidentiels les plus crédibles du Mexique, et accueille le seul parc multisensoriel du pays…">
   <meta property="og:url" content="https://www.bdrealty.mx/fr/kaybe-tulum.html">
   <meta property="og:site_name" content="B&amp;D Realty">
   <meta property="og:locale" content="fr_FR">
@@ -85,7 +85,7 @@
     "availability": "https://schema.org/InStock"
   }
 }</script>
-  <meta name="description" content="KAYBÉ est développé par Grupo Emerita, l’un des promoteurs résidentiels les plus crédibles du Mexique, et accueille le seul parc multisensoriel du pays : un environnement conçu sur mesure qui associe art, nature, son et lumière au sein du domaine. Les acheteurs choisissent entre macro-terrains et villas finies, ce qui leur donne la maîtrise totale du calendrier et du design. Les équipements sont nombreux : piscine semi-olympique, courts de padel, spa, club-house des résidents et corridors verts aménagés. L’architecture en pierre naturelle et aux formes organiques s’intègre parfaitement à la jungle. Grupo Emerita tient ses promesses. Dans un corridor où c’est l’exception, c’est le point le plus important de la liste.">
+  <meta name="description" content="KAYBÉ est développé par Grupo Emerita, l’un des promoteurs résidentiels les plus crédibles du Mexique, et accueille le seul parc multisensoriel du pays…">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Raleway:wght@200;300;400&family=Cormorant+Garamond:ital,wght@0,300;1,300&display=swap" rel="stylesheet">
@@ -170,6 +170,19 @@
     .pc-price span { font-size: 14px !important; }
     @media (max-width: 1080px) { .pg { grid-template-columns: repeat(2, 1fr); } }
     @media (max-width: 700px) { .pg { grid-template-columns: 1fr; padding: 1rem 1rem 4rem; gap: 1.25rem; } }
+
+
+    .lg { max-width: 1280px; margin: 3rem auto 4rem; padding: 0 2.5rem; }
+    .lg-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; border-top: 0.5px solid #CFC6B4; padding-top: 1.6rem; margin-bottom: 1.2rem; }
+    .lg-head h2 { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 30px; color: #2A2820; }
+    .lg-head a { font-size: 10px; letter-spacing: .2em; text-transform: uppercase; color: #9A7D5A; text-decoration: none; white-space: nowrap; }
+    .lg-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+    .lg-item { display: flex; gap: .9rem; align-items: baseline; background: #fff; border: 0.5px solid #E2DACB; padding: 1.1rem 1.2rem; text-decoration: none; transition: border-color .2s; }
+    .lg-item:hover { border-color: #9A7D5A; }
+    .lg-n { font-family: 'Cormorant Garamond', serif; font-size: 26px; color: #9A7D5A; line-height: 1; }
+    .lg-t { font-family: 'EB Garamond', serif; font-size: 18px; line-height: 1.35; color: #2A2820; }
+    @media (max-width: 900px) { .lg-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 700px) { .lg { padding: 0 1rem; } }
 
     @media (max-width: 1000px) {
       .lp-main { grid-template-columns: 1fr; gap: 1rem; }
@@ -284,6 +297,15 @@
       </a>
   </div>
 
+  <section class="lg">
+    <div class="lg-head"><h2>Avant d’acheter</h2><a href="education-library.html">Bibliothèque éducative <span aria-hidden="true">→</span></a></div>
+    <div class="lg-grid">
+      <a class="lg-item" href="foreign-ownership-fideicomiso-mexico.html"><span class="lg-n">01</span><span class="lg-t">Un étranger peut-il être propriétaire au Mexique ? Le fideicomiso expliqué</span></a>
+      <a class="lg-item" href="due-diligence-buying-property-mexico.html"><span class="lg-n">02</span><span class="lg-t">Vérifications préalables : ce qu’il faut contrôler avant d’acheter au Mexique</span></a>
+      <a class="lg-item" href="buying-process-closing-costs-mexico.html"><span class="lg-n">03</span><span class="lg-t">Le processus d’achat au Mexique, étape par étape, et les frais d’acquisition</span></a>
+    </div>
+  </section>
+
   <footer class="site-footer" id="contact">
     <div class="sf-grid">
       <div>
@@ -341,6 +363,6 @@
     }
   </script>
   <script src="../guide-cta.js?v=05975dda"></script>
-  <script src="../site.js?v=b8a4d7a2" defer></script>
+  <script src="../site.js?v=59a89c65" defer></script>
 </body>
 </html>
