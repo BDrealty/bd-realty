@@ -4,9 +4,10 @@
    3. bdLead(): saves a lead to the form service before WhatsApp opens (with where the visitor came from).
    4. Measurement: Google Analytics 4, Meta Pixel, Microsoft Clarity, cookie consent, lead events. */
 
-/* Paste your Formspree form URL here once (e.g. 'https://formspree.io/f/abcdwxyz').
-   Every form on the site (guide, villas, beachfront, developments, investors, sell) then saves leads. */
-window.BD_FORM_ENDPOINT = '';
+/* Where every form lead is sent (guide, property pages, villas, beachfront, developments, investors, sell):
+   the B&D Google Apps Script web app, which adds it to Pipedrive and emails Benjamin
+   (source: bd-realty-coworker/tools/lead_receiver/Code.gs). Empty = leads are not saved. */
+window.BD_FORM_ENDPOINT = 'https://script.google.com/macros/s/AKfycbwLD6uflc8c3wFHtsMmT4zNTgT3eWDc4jBQFt8YhCwpminQfDvQeeZzW9adb5mM_cex/exec';
 
 /* Measurement IDs. Nothing loads while they are empty.
    ga4: 'G-XXXXXXXXXX' (Google Analytics) · metaPixel: '123456789012345' (Meta Events Manager) · clarity: 'abcdefghij' (Microsoft Clarity).
@@ -46,11 +47,10 @@ window.bdLead = function (data) {
     Object.keys(a).forEach(function (k) { data[k] = a[k]; });
     data.submittedAt = new Date().toLocaleString('en-GB', { timeZone: 'America/Cancun' }) + ' (Cancun)';
     var body = JSON.stringify(data);
-    if (navigator.sendBeacon) {
-      navigator.sendBeacon(window.BD_FORM_ENDPOINT, new Blob([body], { type: 'application/json' }));
-    } else {
-      fetch(window.BD_FORM_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: body, keepalive: true });
-    }
+    /* plain text, so the request needs no CORS preflight (the Google script reads it as JSON) */
+    var sent = false;
+    try { sent = navigator.sendBeacon && navigator.sendBeacon(window.BD_FORM_ENDPOINT, new Blob([body], { type: 'text/plain;charset=UTF-8' })); } catch (x) {}
+    if (!sent) fetch(window.BD_FORM_ENDPOINT, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=UTF-8' }, body: body, keepalive: true });
   } catch (e) {}
 };
 

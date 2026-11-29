@@ -353,28 +353,11 @@
         showSuccess();
       };
 
-      if (!FORM_ENDPOINT) {
-        finish();
-        return;
-      }
-
-      var done = false;
-      var settle = function () {
-        if (done) return;
-        done = true;
-        finish();
-      };
-
-      /* Don't let a slow or failed request hold up the download. */
-      setTimeout(settle, 3500);
-
-      fetch(FORM_ENDPOINT, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify(lead)
-      }).then(settle).catch(settle);
+      /* the lead goes out with the shared sender in site.js (never blocks the download) */
+      if (window.bdLead) window.bdLead(lead);
+      setTimeout(finish, 400);
     }
   </script>
-  <script src="../site.js?v=b7ac755b" defer></script>
+  <script src="../site.js?v=d37333ab" defer></script>
 </body>
 </html>

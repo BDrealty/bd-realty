@@ -355,8 +355,8 @@
       e.preventDefault();
       var n = document.getElementById('lp-name').value.trim(), m = document.getElementById('lp-email').value.trim();
       var p = document.getElementById('lp-phone').value.trim(), t = document.getElementById('lp-msg').value.trim();
-      var prop = "Aria Puerto Cancún";
-      if (window.bdLead) bdLead({ source: document.title, _subject: 'New property enquiry: ' + prop, property: prop, name: n, email: m, phone: p, message: t });
+      var prop = "Aria Puerto Cancún", price = "Desde $420,000 USD · De 1 a 3 recámaras · 190–600 m²";
+      if (window.bdLead) bdLead({ source: document.title, _subject: 'New property enquiry: ' + prop, property: prop, price: price, name: n, email: m, phone: p, message: t });
       window.open('https://wa.me/529982918258?text=' + encodeURIComponent('New enquiry for ' + prop + '\nName: ' + n + '\nEmail: ' + m + (p ? '\nPhone: ' + p : '') + (t ? '\nMessage: ' + t : '')), '_blank');
       document.getElementById('lp-form').style.display = 'none';
       document.getElementById('lp-ok').style.display = 'block';
@@ -364,6 +364,6 @@
     }
   </script>
   <script src="../guide-cta.js?v=05975dda"></script>
-  <script src="../site.js?v=b7ac755b" defer></script>
+  <script src="../site.js?v=d37333ab" defer></script>
 </body>
 </html>

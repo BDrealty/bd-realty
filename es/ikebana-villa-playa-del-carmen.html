@@ -360,8 +360,8 @@
       e.preventDefault();
       var n = document.getElementById('lp-name').value.trim(), m = document.getElementById('lp-email').value.trim();
       var p = document.getElementById('lp-phone').value.trim(), t = document.getElementById('lp-msg').value.trim();
-      var prop = "Ikebana Villa";
-      if (window.bdLead) bdLead({ source: document.title, _subject: 'New property enquiry: ' + prop, property: prop, name: n, email: m, phone: p, message: t });
+      var prop = "Ikebana Villa", price = "$1,250,000 USD";
+      if (window.bdLead) bdLead({ source: document.title, _subject: 'New property enquiry: ' + prop, property: prop, price: price, name: n, email: m, phone: p, message: t });
       window.open('https://wa.me/529988654691?text=' + encodeURIComponent('New enquiry for ' + prop + '\nName: ' + n + '\nEmail: ' + m + (p ? '\nPhone: ' + p : '') + (t ? '\nMessage: ' + t : '')), '_blank');
       document.getElementById('lp-form').style.display = 'none';
       document.getElementById('lp-ok').style.display = 'block';
@@ -369,6 +369,6 @@
     }
   </script>
   <script src="../guide-cta.js?v=05975dda"></script>
-  <script src="../site.js?v=b7ac755b" defer></script>
+  <script src="../site.js?v=d37333ab" defer></script>
 </body>
 </html>
