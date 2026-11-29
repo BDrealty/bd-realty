@@ -11,7 +11,7 @@ window.BD_FORM_ENDPOINT = '';
 /* Measurement IDs. Nothing loads while they are empty.
    ga4: 'G-XXXXXXXXXX' (Google Analytics) · metaPixel: '123456789012345' (Meta Events Manager) · clarity: 'abcdefghij' (Microsoft Clarity).
    GA4 starts cookieless (Consent Mode v2); cookies, the Meta Pixel and Clarity load only after the visitor accepts. */
-window.BD_TRACKING = { ga4: '', metaPixel: '', clarity: '' };
+window.BD_TRACKING = { ga4: 'G-5Q6N9L8Y05', metaPixel: '', clarity: 'zlboay4q7p' };
 
 /* Where the visitor came from (UTM tags, ad click ids, referring site). Kept for this visit; also for
    later visits once cookies are accepted. Sent with every lead so the CRM knows the source. */
