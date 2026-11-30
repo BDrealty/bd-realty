@@ -43,6 +43,14 @@ window.bdLead = function (data) {
     data.page = location.href;
     data.language = document.documentElement.lang || 'en';
     data.event_id = id;
+    /* for the Conversions API copy of this Lead: only used when the visitor accepted cookies */
+    try { data.consent = localStorage.getItem('bd_consent') || ''; } catch (x) {}
+    if (data.consent === 'granted') {
+      var ck = function (n) { var m = document.cookie.match(new RegExp('(?:^|; )' + n + '=([^;]*)')); return m ? decodeURIComponent(m[1]) : ''; };
+      data.fbp = ck('_fbp');
+      data.fbc = ck('_fbc');
+      data.ua = navigator.userAgent;
+    }
     var a = window.bdAttribution();
     Object.keys(a).forEach(function (k) { data[k] = a[k]; });
     data.submittedAt = new Date().toLocaleString('en-GB', { timeZone: 'America/Cancun' }) + ' (Cancun)';
