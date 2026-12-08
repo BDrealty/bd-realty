@@ -309,9 +309,7 @@
   "inLanguage": [
     "en",
     "es",
-    "fr",
-    "ru",
-    "de"
+    "fr"
   ]
 }
   </script>
@@ -321,13 +319,7 @@
 </head>
 <body>
 
-  <div class="lang-bar">
-    <button class="lang-btn active" data-lang="en" onclick="bdSetLang('en')">EN</button>
-    <button class="lang-btn" data-lang="es" onclick="bdSetLang('es')">ES</button>
-    <button class="lang-btn" data-lang="fr" onclick="bdSetLang('fr')">FR</button>
-    <button class="lang-btn" data-lang="ru" onclick="bdSetLang('ru')">RU</button>
-    <button class="lang-btn" data-lang="de" onclick="bdSetLang('de')">DE</button>
-  </div>
+  <div class="lang-bar"><a class="lang-btn active" href="index.html" hreflang="en">EN</a><a class="lang-btn" href="es/" hreflang="es">ES</a><a class="lang-btn" href="fr/" hreflang="fr">FR</a></div>
 
   <div class="nav-scrim" id="navScrim" onclick="closeMenu()"></div>
   <div class="nav-overlay" id="navOverlay" aria-hidden="true">
@@ -633,6 +625,7 @@
       <div>
         <div class="sf-h">Contact</div>
         <ul class="sf-contact">
+          <li><a href="https://calendar.app.google/P7L3HxF1bsaGcLbD7" target="_blank" rel="noopener">Book a free consultation</a></li>
           <li><a href="https://wa.me/529988654691" target="_blank" rel="noopener">Benjamin Brasher · +52 998 865 4691</a></li>
           <li><a href="https://wa.me/529982918258" target="_blank" rel="noopener">Jennifer Duzant · +52 998 291 8258</a></li>
           <li><a href="mailto:benjamin@bdrealty.mx">benjamin@bdrealty.mx</a></li>
@@ -696,8 +689,6 @@
       setInterval(function(){ goSlide(current + 1); }, 5500);
     })();
   </script>
-  <script src="lang.js?v=bbfc98ea"></script>
-  <script>bdInitLang();</script>
   <script src="guide-cta.js?v=05975dda"></script>
   <script src="site.js?v=b0e6967d" defer></script>
 </body>
