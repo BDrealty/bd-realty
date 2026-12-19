@@ -104,6 +104,19 @@
       "position": 6,
       "item": {
         "@type": "Offer",
+        "name": "Costa Beach",
+        "url": "https://www.bdrealty.mx/es/top10-beachfront.html#costa-beach",
+        "image": "https://www.bdrealty.mx/costa-beach-1.webp",
+        "description": "Corasol · Playa del Carmen",
+        "price": "2395000",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "item": {
+        "@type": "Offer",
         "name": "Canales Estate",
         "url": "https://www.bdrealty.mx/es/top10-beachfront.html#canales-estate",
         "image": "https://www.bdrealty.mx/canales-estate-1.webp",
@@ -114,7 +127,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 7,
+      "position": 8,
       "item": {
         "@type": "Offer",
         "name": "Casa Alina",
@@ -462,6 +475,18 @@
           <div class="dev-card-price">$2,750,000 USD <span style="font-size:16px;color:#9A9080;text-decoration:line-through;margin-left:6px">$3,200,000 USD</span></div>
         </div>
       </div>
+    
+      <div class="dev-card" data-city="playa" onclick="openModal('costa-beach')">
+        <div class="dev-card-img" data-bg="../costa-beach-1.webp"></div>
+        <div class="dev-card-body">
+          <div class="dev-card-eyebrow">Corasol · Playa del Carmen</div>
+          <div class="dev-card-name">Costa Beach</div>
+          <div class="dev-card-specs">
+            <span>4 rec.</span><span class="dev-spec-sep"> · </span><span>3 baños</span><span class="dev-spec-sep"> · </span><span>313 m² interiores</span>
+          </div>
+          <div class="dev-card-price">$2,395,000 USD</div>
+        </div>
+      </div>
 </div>
     <div class="empty-state-dev" id="empty-state-dev">
       Por ahora no hay propiedades frente al mar en esta zona.
@@ -603,6 +628,47 @@
 
     // Real development photos (3 per property, sourced from official sites)
     const devPhotos = {
+          "costa-beach": [
+                "../costa-beach-1.webp",
+                "../costa-beach-2.webp",
+                "../costa-beach-3.webp",
+                "../costa-beach-4.webp",
+                "../costa-beach-5.webp",
+                "../costa-beach-6.webp",
+                "../costa-beach-7.webp",
+                "../costa-beach-8.webp",
+                "../costa-beach-9.webp",
+                "../costa-beach-10.webp",
+                "../costa-beach-11.webp",
+                "../costa-beach-12.webp",
+                "../costa-beach-13.webp",
+                "../costa-beach-14.webp",
+                "../costa-beach-15.webp",
+                "../costa-beach-16.webp",
+                "../costa-beach-17.webp",
+                "../costa-beach-18.webp",
+                "../costa-beach-19.webp",
+                "../costa-beach-20.webp",
+                "../costa-beach-21.webp",
+                "../costa-beach-22.webp",
+                "../costa-beach-23.webp",
+                "../costa-beach-24.webp",
+                "../costa-beach-25.webp",
+                "../costa-beach-26.webp",
+                "../costa-beach-27.webp",
+                "../costa-beach-28.webp",
+                "../costa-beach-29.webp",
+                "../costa-beach-30.webp",
+                "../costa-beach-31.webp",
+                "../costa-beach-32.webp",
+                "../costa-beach-33.webp",
+                "../costa-beach-34.webp",
+                "../costa-beach-35.webp",
+                "../costa-beach-36.webp",
+                "../costa-beach-37.webp",
+                "../costa-beach-38.webp",
+                "../costa-beach-39.webp"
+          ],
           "villa-sha": [
                 "../villa-sha-1.webp",
                 "../villa-sha-2.webp",
@@ -759,6 +825,24 @@
                 "why": "Solo la playa justifica la inversión. Todo lo demás, el golf, las albercas, la ubicación y la ocupación comprobada, suma a favor. Mareazul es la compra frente al mar más completa de Playa del Carmen.",
                 "position": "Frente al mar consolidado · Club de playa en operación · Sin riesgo de construcción"
           },
+          "costa-beach": {
+                "wa": BEN,
+                "eyebrow": "08 · Corasol · Playa del Carmen",
+                "title": "Costa Beach",
+                "price": "$2,395,000 USD",
+                "image": "../costa-beach-1.webp",
+                "bio": "Una residencia frente al mar Caribe que se entrega totalmente amueblada. La sala principal se abre con ventanales de piso a techo a una terraza techada con sala, comedor y asador integrado. Acceso privado por elevador, cocina de roble blanco y cuarcita con electrodomésticos SMEG, y el club de playa, las albercas, el spa y el gimnasio de Costa. Cuatro recámaras y tres baños en 313 m² interiores, con dos lugares de estacionamiento. Cuota de mantenimiento de USD 1,350 al mes.",
+                "highlights": [
+                      "Frente al mar · Corasol",
+                      "Se entrega totalmente amueblado",
+                      "Acceso privado por elevador",
+                      "Cocina de roble blanco y cuarcita · SMEG",
+                      "Terraza techada con asador integrado",
+                      "Beach club · Albercas · Spa · Gimnasio · Club infantil · Restaurantes"
+                ],
+                "why": "",
+                "position": ""
+          },
           "canales-estate": {
                 "wa": BEN,
                 "eyebrow": "06 · Cancún",
@@ -810,6 +894,8 @@
       document.getElementById('modal-bio').innerHTML = d.bio.split('\n\n').map(p => `<p>${p}</p>`).join('');
       document.getElementById('modal-why').textContent = d.why;
       document.getElementById('modal-position').textContent = d.position;
+      document.getElementById('modal-why').parentElement.style.display = d.why ? '' : 'none';
+      document.getElementById('modal-position').parentElement.style.display = d.position ? '' : 'none';
 
       // Highlights
       const hl = document.getElementById('modal-highlights');

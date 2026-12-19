@@ -192,6 +192,32 @@
       "position": 12,
       "item": {
         "@type": "Offer",
+        "name": "Casa Via Serena",
+        "url": "https://www.bdrealty.mx/es/top10-villas.html#via-serena",
+        "description": "4 rec. + estudio · 6.5 baños · 684 m² construidos · 406 m² de terreno · Selvamar · Playa del Carmen",
+        "image": "https://www.bdrealty.mx/via-serena-1.webp",
+        "price": "19000000",
+        "priceCurrency": "MXN"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "item": {
+        "@type": "Offer",
+        "name": "Casa Sueño 1",
+        "url": "https://www.bdrealty.mx/es/top10-villas.html#casa-sueno-1",
+        "description": "7 rec. · Playacar Phase II · Playa del Carmen",
+        "image": "https://www.bdrealty.mx/casa-sueno-1.webp",
+        "price": "2400000",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "item": {
+        "@type": "Offer",
         "name": "Lake House",
         "url": "https://www.bdrealty.mx/es/top10-villas.html#lakehouse",
         "description": "4 rec. · 4.5 baños · 603 m² habitables · 1,640 m² de terreno · Playacar Phase II · Playa del Carmen",
@@ -202,7 +228,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 13,
+      "position": 15,
       "item": {
         "@type": "Offer",
         "name": "Ikebana Villa",
@@ -215,7 +241,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 14,
+      "position": 16,
       "item": {
         "@type": "Offer",
         "name": "Casa Marita",
@@ -520,6 +546,28 @@
           <div class="villa-card-price">$30,503,000 MXN</div>
         </div>
       </div>
+      <div class="villa-card" data-city="playa" onclick="openVilla('via-serena')">
+        <div class="villa-card-img" data-bg="../via-serena-1.webp"></div>
+        <div class="villa-card-body">
+          <div class="villa-card-eyebrow">Selvamar · Playa del Carmen</div>
+          <h3 class="villa-card-name">Casa Via Serena</h3>
+          <div class="villa-card-specs">
+            <span>4 rec. + estudio</span><span class="villa-spec-sep"> · </span><span>6.5 baños</span><span class="villa-spec-sep"> · </span><span>684 m² construidos</span><span class="villa-spec-sep"> · </span><span>406 m² de terreno</span>
+          </div>
+          <div class="villa-card-price">$19,000,000 MXN</div>
+        </div>
+      </div>
+      <div class="villa-card" data-city="playa" onclick="openVilla('casa-sueno-1')">
+        <div class="villa-card-img" data-bg="../casa-sueno-1.webp"></div>
+        <div class="villa-card-body">
+          <div class="villa-card-eyebrow">Playacar Phase II · Playa del Carmen</div>
+          <h3 class="villa-card-name">Casa Sueño 1</h3>
+          <div class="villa-card-specs">
+            <span>7 rec.</span>
+          </div>
+          <div class="villa-card-price">$2,400,000 USD</div>
+        </div>
+      </div>
       <div class="villa-card" data-city="playa" onclick="openVilla('lakehouse')">
         <div class="villa-card-img" data-bg="../lakehouse-1.webp"></div>
         <div class="villa-card-body">
@@ -773,7 +821,28 @@
         specs: '4 rec. · 4.5 baños · 507 m² habitables · 591 m² de terreno',
         desc: 'Una de solo 35 villas de Palm Villas, diseñadas por Sordo Madaleno con una forma inspirada en el cubo Rubik, dentro de Corasol. Amplias terrazas y espacios, aire acondicionado central y vista a los hoyos 10 y 11 del campo de golf Gran Coyote. Alberca privada y jardín abiertos hacia los greens del Gran Coyote. Cuenta con programa de renta vacacional, y los propietarios disfrutan de acceso a la playa y al golf como parte de Corasol. Corasol es la principal comunidad residencial privada de la Riviera Maya, a minutos de Playa del Carmen, con el campo de golf Gran Coyote, el Costa Beach Club y playa privada. Algunas imágenes se comparten entre los anuncios de Palm Villas y pueden mostrar otra villa del proyecto.',
         photos: ['../palmvillas-corasol-1.webp','../palmvillas-corasol-2.webp','../palmvillas-corasol-3.webp','../palmvillas-corasol-4.webp','../palmvillas-corasol-5.webp','../palmvillas-corasol-6.webp','../palmvillas-corasol-7.webp','../palmvillas-corasol-8.webp','../palmvillas-corasol-9.webp','../palmvillas-corasol-10.webp'],
-        wa: 'Hola%2C+me+interesa+Palm+Villas+en+Corasol%2C+Playa+del+Carmen.+%C2%BFPodemos+agendar+una+visita%3F'
+        wa: 'Hola%2C+me+interesa+Palm+Villas+en+Corasol%2C+Playa+del+Carmen.+%C2%BFPodemos+agendar+una+visita%3F',
+        options: [{ id: 'villa-7', title: 'Villa 7', price: '$1,900,000 USD', specs: '5 rec. · 6.5 baños · 427 m² interiores · 598 m² en total',
+          desc: 'Una residencia diseñada por Sordo Madaleno junto al campo de golf Gran Coyote, en tres niveles con terraza en la azotea y alberca privada. 427 m² interiores y 171 m² exteriores, 598 m² en total. Los propietarios cuentan con administración de la propiedad todo el año y acceso a la playa y al golf dentro de Corasol. Las imágenes provienen del folleto de Palm Villas y pueden mostrar otra villa del proyecto.',
+          photos: ['../palm-villa-7-1.webp','../palm-villa-7-2.webp','../palm-villa-7-3.webp','../palm-villa-7-4.webp','../palm-villa-7-5.webp','../palm-villa-7-6.webp','../palm-villa-7-7.webp','../palm-villa-7-8.webp','../palm-villa-7-9.webp','../palm-villa-7-10.webp'] }]
+      },
+      'via-serena': {
+        eyebrow: 'Selvamar · Playa del Carmen',
+        title: 'Casa Via Serena',
+        price: '$19,000,000 MXN',
+        specs: '4 rec. + estudio · 6.5 baños · 684 m² construidos · 406 m² de terreno',
+        desc: 'Una villa de diseño construida en 2019, con piedra maya y chukum por fuera, madera maciza de Pucté y microcemento por dentro. Ventanales de piso a techo abren las áreas sociales hacia una alberca con carril de nado, y la azotea tiene una segunda sala con jacuzzi, asador y un asoleadero de Cumarú. Cuatro recámaras más un estudio, seis baños completos y un medio baño, y estacionamiento para cuatro autos en el semisótano. Cuota de mantenimiento de MXN 3,268 al mes.',
+        photos: ['../via-serena-1.webp','../via-serena-2.webp','../via-serena-3.webp','../via-serena-4.webp','../via-serena-5.webp','../via-serena-6.webp','../via-serena-7.webp','../via-serena-8.webp','../via-serena-9.webp','../via-serena-10.webp','../via-serena-11.webp','../via-serena-12.webp','../via-serena-13.webp','../via-serena-14.webp','../via-serena-15.webp','../via-serena-16.webp','../via-serena-17.webp','../via-serena-18.webp','../via-serena-19.webp','../via-serena-20.webp','../via-serena-21.webp','../via-serena-22.webp','../via-serena-23.webp','../via-serena-24.webp'],
+        wa: 'Hola%2C+me+interesa+Casa+Via+Serena+en+Selvamar%2C+Playa+del+Carmen.+%C2%BFPodemos+agendar+una+visita%3F'
+      },
+      'casa-sueno-1': {
+        eyebrow: 'Playacar Phase II · Playa del Carmen',
+        title: 'Casa Sueño 1',
+        price: '$2,400,000 USD',
+        specs: '7 rec.',
+        desc: 'Una casa de siete recámaras construida alrededor de una alberca larga y un jardín con hamacas. Una terraza techada tiene una sala exterior y una mesa de comedor larga, y adentro hay una cocina abierta, un bar con muros de piedra en el nivel inferior y un gimnasio.',
+        photos: ['../casa-sueno-1.webp','../casa-sueno-2.webp','../casa-sueno-3.webp','../casa-sueno-4.webp','../casa-sueno-5.webp','../casa-sueno-6.webp','../casa-sueno-7.webp','../casa-sueno-8.webp','../casa-sueno-9.webp','../casa-sueno-10.webp','../casa-sueno-11.webp','../casa-sueno-12.webp','../casa-sueno-13.webp','../casa-sueno-14.webp','../casa-sueno-15.webp','../casa-sueno-16.webp','../casa-sueno-17.webp','../casa-sueno-18.webp','../casa-sueno-19.webp','../casa-sueno-20.webp','../casa-sueno-21.webp','../casa-sueno-22.webp','../casa-sueno-23.webp','../casa-sueno-24.webp'],
+        wa: 'Hola%2C+me+interesa+Casa+Sue%C3%B1o+1+en+Playacar+Phase+II%2C+Playa+del+Carmen.+%C2%BFPodemos+agendar+una+visita%3F'
       },
       'lakehouse': {
         eyebrow: 'Playacar Phase II · Playa del Carmen',

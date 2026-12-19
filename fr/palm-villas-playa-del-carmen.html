@@ -171,6 +171,11 @@
     .lp-bro-ok a { color: #9A7D5A; font-family: 'Raleway', sans-serif; font-size: 10px; letter-spacing: .2em; text-transform: uppercase; display: inline-block; margin-top: .6rem; }
     .lp-bro-link { display: inline-block; margin-top: .7rem; font-family: 'Raleway', sans-serif; font-size: 10px; letter-spacing: .2em; text-transform: uppercase; color: #9A7D5A; text-decoration: none; border-bottom: 0.5px solid #9A7D5A; padding-bottom: 2px; }
     .lp-photos { max-width: 1280px; margin: 0 auto; padding: 0 2.5rem 3rem; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .lp-opt { border-top: .5px solid #DDD8CE; padding-top: 1.6rem; }
+    .lp-opt-price { font-family: 'EB Garamond', serif; font-size: 26px; color: #2A2820; margin: .2rem 0 .4rem; }
+    .lp-opt-specs { font-size: 13px; color: #6B6455; margin-bottom: 1rem; }
+    .lp-opt-photos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 1.2rem; }
+    .lp-opt-photos img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; background: #E8E2D6; }
     .lp-photos img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; background: #E8E2D6; }
     .lp-more { max-width: 1280px; margin: 0 auto; padding: 1rem 2.5rem 0; display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
     .lp-more h2 { font-family: 'EB Garamond', serif; font-weight: 400; font-size: 30px; color: #2A2820; }
@@ -217,6 +222,7 @@
       .lp-ph:nth-child(n+4) { display: none; }
       .lp-hl { grid-template-columns: 1fr; }
       .lp-photos { grid-template-columns: 1fr 1fr; gap: 4px; }
+      .lp-opt-photos { grid-template-columns: 1fr 1fr; gap: 4px; }
       .lp-text { font-size: 19px; }
       .lp-price { font-size: 21px; }
     }
@@ -250,6 +256,13 @@
         <section class="lp-sec">
           <h2 class="lp-h">À propos de ce bien</h2>
           <p class="lp-text">L’une des 35 villas seulement de Palm Villas, conçues par Sordo Madaleno avec une forme inspirée du Rubik’s Cube, au sein de Corasol. Grandes terrasses et espaces de vie, climatisation centralisée et vue sur les 10e et 11e trous du golf Gran Coyote. Une piscine privée et un jardin s’ouvrent sur les greens du Gran Coyote. Un programme de location saisonnière est disponible, et les propriétaires profitent de l’accès à la plage et au golf de Corasol. Corasol est la première communauté résidentielle privée de la Riviera Maya, à quelques minutes de Playa del Carmen, avec le golf Gran Coyote, le Costa Beach Club et une plage privée. Certaines images sont communes aux annonces Palm Villas et peuvent montrer une autre villa du projet.</p>
+        </section>
+        <section class="lp-sec lp-opt" id="villa-7">
+          <h2 class="lp-h">Également disponible : Villa 7</h2>
+          <div class="lp-opt-price">1 900 000 USD</div>
+          <div class="lp-opt-specs"><span>5 ch.</span><span class="lp-sep"> · </span><span>6,5 sdb</span><span class="lp-sep"> · </span><span>427 m² intérieurs</span><span class="lp-sep"> · </span><span>598 m² au total</span></div>
+          <p class="lp-text">Une villa signée Sordo Madaleno le long du golf Gran Coyote, sur trois niveaux avec toit-terrasse et piscine privée. 427 m² intérieurs et 171 m² extérieurs, 598 m² au total. Les propriétaires bénéficient d'une gestion locative toute l'année et d'un accès à la plage et au golf au sein de Corasol. Les images proviennent de la brochure de Palm Villas et peuvent montrer une autre villa du projet.</p>
+          <div class="lp-opt-photos"><img src="../palm-villa-7-1.webp" alt="Palm Villas, Villa 7 — photo 1" loading="lazy" decoding="async"><img src="../palm-villa-7-2.webp" alt="Palm Villas, Villa 7 — photo 2" loading="lazy" decoding="async"><img src="../palm-villa-7-3.webp" alt="Palm Villas, Villa 7 — photo 3" loading="lazy" decoding="async"><img src="../palm-villa-7-4.webp" alt="Palm Villas, Villa 7 — photo 4" loading="lazy" decoding="async"><img src="../palm-villa-7-5.webp" alt="Palm Villas, Villa 7 — photo 5" loading="lazy" decoding="async"><img src="../palm-villa-7-6.webp" alt="Palm Villas, Villa 7 — photo 6" loading="lazy" decoding="async"><img src="../palm-villa-7-7.webp" alt="Palm Villas, Villa 7 — photo 7" loading="lazy" decoding="async"><img src="../palm-villa-7-8.webp" alt="Palm Villas, Villa 7 — photo 8" loading="lazy" decoding="async"><img src="../palm-villa-7-9.webp" alt="Palm Villas, Villa 7 — photo 9" loading="lazy" decoding="async"><img src="../palm-villa-7-10.webp" alt="Palm Villas, Villa 7 — photo 10" loading="lazy" decoding="async"></div>
         </section>
         <section class="lp-sec">
           <h2 class="lp-h">Destination</h2>
@@ -305,13 +318,13 @@
           <div class="pc-price">16 500 000 MXN</div>
         </div>
       </a>
-      <a class="pc" href="lake-house-playa-del-carmen.html" data-city="playa" data-types="villa" data-price="1888000" data-order="11">
-        <div class="pc-img" data-bg="../lakehouse-1.webp"><span class="pc-tag">Villa</span></div>
+      <a class="pc" href="casa-via-serena-playa-del-carmen.html" data-city="playa" data-types="villa" data-price="1055555" data-order="11">
+        <div class="pc-img" data-bg="../via-serena-1.webp"><span class="pc-tag">Villa</span></div>
         <div class="pc-body">
-          <div class="pc-eyebrow">Playacar Phase II · Playa del Carmen</div>
-          <h2 class="pc-name">Lake House</h2>
-          <div class="pc-specs"><span>4 ch.</span><span class="pc-sep"> · </span><span>4,5 sdb</span><span class="pc-sep"> · </span><span>603 m² habitables</span><span class="pc-sep"> · </span><span>1 640 m² de terrain</span></div>
-          <div class="pc-price">1 888 000 USD</div>
+          <div class="pc-eyebrow">Selvamar · Playa del Carmen</div>
+          <h2 class="pc-name">Casa Via Serena</h2>
+          <div class="pc-specs"><span>4 ch. + studio</span><span class="pc-sep"> · </span><span>6,5 sdb</span><span class="pc-sep"> · </span><span>684 m² construits</span><span class="pc-sep"> · </span><span>406 m² de terrain</span></div>
+          <div class="pc-price">19 000 000 MXN</div>
         </div>
       </a>
   </div>
