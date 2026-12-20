@@ -49,6 +49,19 @@
       "position": 1,
       "item": {
         "@type": "Offer",
+        "name": "4-Bedroom Villa with Two Pools",
+        "url": "https://www.bdrealty.mx/fr/top10-villas.html#villa-region-15",
+        "description": "4 ch. · 4,5 sdb · 280 m² construits · 300 m² de terrain · Région 15 · Tulum",
+        "image": "https://www.bdrealty.mx/villa-region-15-1.webp",
+        "price": "575000",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "Offer",
         "name": "Villa Coco Dar Lalla",
         "url": "https://www.bdrealty.mx/fr/top10-villas.html#coco",
         "description": "4 ch. · 3 sdb · 360 m² habitables · 460 m² de terrain · Aldea Zama · Tulum",
@@ -59,7 +72,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 2,
+      "position": 3,
       "item": {
         "@type": "Offer",
         "name": "Villa Kahaal",
@@ -72,7 +85,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 3,
+      "position": 4,
       "item": {
         "@type": "Offer",
         "name": "The Artist's Mansion",
@@ -85,7 +98,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 4,
+      "position": 5,
       "item": {
         "@type": "Offer",
         "name": "Senderos Mayakoba Residence",
@@ -98,7 +111,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 5,
+      "position": 6,
       "item": {
         "@type": "Offer",
         "name": "La Casona",
@@ -111,7 +124,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 6,
+      "position": 7,
       "item": {
         "@type": "Offer",
         "name": "Canales Estate",
@@ -124,7 +137,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 7,
+      "position": 8,
       "item": {
         "@type": "Offer",
         "name": "Canal Residence",
@@ -137,7 +150,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 8,
+      "position": 9,
       "item": {
         "@type": "Offer",
         "name": "Casa Shalva",
@@ -150,7 +163,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 9,
+      "position": 10,
       "item": {
         "@type": "Offer",
         "name": "Casa Alina",
@@ -163,7 +176,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 10,
+      "position": 11,
       "item": {
         "@type": "Offer",
         "name": "Villa Neek",
@@ -176,7 +189,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 11,
+      "position": 12,
       "item": {
         "@type": "Offer",
         "name": "Palm Villas",
@@ -189,7 +202,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 12,
+      "position": 13,
       "item": {
         "@type": "Offer",
         "name": "Casa Via Serena",
@@ -202,7 +215,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 13,
+      "position": 14,
       "item": {
         "@type": "Offer",
         "name": "Casa Sueño 1",
@@ -215,7 +228,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 14,
+      "position": 15,
       "item": {
         "@type": "Offer",
         "name": "Caribbean Dream Beach House",
@@ -228,7 +241,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 15,
+      "position": 16,
       "item": {
         "@type": "Offer",
         "name": "Lake House",
@@ -241,7 +254,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 16,
+      "position": 17,
       "item": {
         "@type": "Offer",
         "name": "Ikebana Villa",
@@ -254,7 +267,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 17,
+      "position": 18,
       "item": {
         "@type": "Offer",
         "name": "Casa Marita",
@@ -433,6 +446,17 @@
   <div class="villas-section">
     <div class="villa-cards" id="villa-cards">
 
+      <div class="villa-card" data-city="tulum" onclick="openVilla('villa-region-15')">
+        <div class="villa-card-img" data-bg="../villa-region-15-1.webp"></div>
+        <div class="villa-card-body">
+          <div class="villa-card-eyebrow">Région 15 · Tulum</div>
+          <h3 class="villa-card-name">4-Bedroom Villa with Two Pools</h3>
+          <div class="villa-card-specs">
+            <span>4 ch.</span><span class="villa-spec-sep"> · </span><span>4,5 sdb</span><span class="villa-spec-sep"> · </span><span>280 m² construits</span><span class="villa-spec-sep"> · </span><span>300 m² de terrain</span>
+          </div>
+          <div class="villa-card-price">575 000 USD</div>
+        </div>
+      </div>
       <div class="villa-card" data-city="tulum" onclick="openVilla('coco')">
         <div class="villa-card-img" data-bg="../coco-1.webp"></div>
         <div class="villa-card-body">
@@ -748,6 +772,15 @@
 
   <script>
     const villas = {
+      'villa-region-15': {
+        eyebrow: 'Région 15 · Tulum',
+        title: '4-Bedroom Villa with Two Pools',
+        price: '575 000 USD',
+        specs: '4 ch. · 4,5 sdb · 280 m² construits · 300 m² de terrain',
+        desc: 'Four bedrooms and 4.5 bathrooms, with room for a fifth bedroom, and space for 10 guests. A private pool in the garden, a second pool on the rooftop and views over the jungle. Two enclosed parking spaces. Fully equipped and decorated, ready to move in (turnkey). Rented as a vacation home since July 2023, with 5-star guest reviews. The actual rental figures, not projections, are available on request.',
+        photos: ['../villa-region-15-1.webp','../villa-region-15-2.webp','../villa-region-15-3.webp','../villa-region-15-4.webp','../villa-region-15-5.webp','../villa-region-15-6.webp','../villa-region-15-7.webp','../villa-region-15-8.webp','../villa-region-15-9.webp','../villa-region-15-10.webp','../villa-region-15-11.webp','../villa-region-15-12.webp','../villa-region-15-13.webp','../villa-region-15-14.webp','../villa-region-15-15.webp','../villa-region-15-16.webp','../villa-region-15-17.webp','../villa-region-15-18.webp','../villa-region-15-19.webp','../villa-region-15-20.webp','../villa-region-15-21.webp'],
+        wa: 'Bonjour%2C+4-bedroom+villa+with+two+pools+%C3%A0+Region+15%2C+Tulum+m%E2%80%99int%C3%A9resse.+Pourrions-nous+organiser+une+visite+%3F'
+      },
       coco: {
         eyebrow: 'Aldea Zama · Tulum',
         title: 'Villa Coco Dar Lalla',
