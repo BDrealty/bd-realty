@@ -103,6 +103,22 @@
     .gallery-dot.active { background: #fff; }
     .gallery-counter { position: absolute; bottom: 1.25rem; right: 1.5rem; font-size: 10px; letter-spacing: 0.12em; color: rgba(255,255,255,0.6); font-family: 'Raleway', sans-serif; }
 
+    /* PORTFOLIO + WHATSAPP */
+    .cap { width: calc(100% - 5rem); max-width: 1040px; box-sizing: border-box; margin: 2rem auto 0; padding: 1.75rem 2rem; background: #fff; border: 0.5px solid #DDD8CE; border-radius: 2px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.25rem 2.5rem; align-items: center; }
+    .cap-t { font-family: 'EB Garamond', serif; font-weight: 400; font-size: 26px; line-height: 1.15; color: #2A2820; margin: 0 0 .35rem; }
+    .cap-p { font-size: 13px; line-height: 1.6; color: #5E564A; margin: 0; }
+    .cap-row { display: flex; }
+    .cap-row input { flex: 1; min-width: 0; height: 48px; padding: 0 14px; border: 0.5px solid #C4B89A; border-right: none; border-radius: 0; background: #F5F1EA; font-family: 'Raleway', sans-serif; font-size: 16px; color: #2A2820; }
+    .cap-row button, .cap-wa { height: 48px; padding: 0 20px; display: flex; align-items: center; justify-content: center; border: none; border-radius: 0; cursor: pointer; font-family: 'Raleway', sans-serif; font-size: 11px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; text-decoration: none; white-space: nowrap; }
+    .cap-row button { background: #2A2820; color: #F5F1EA; }
+    .cap-row button:hover { background: #7A6240; }
+    .cap-wa { margin-top: .6rem; background: #fff; color: #2A2820; border: 1px solid #2A2820; }
+    .cap-wa:hover { background: #2A2820; color: #F5F1EA; }
+    .cap-ok { display: none; font-size: 14px; line-height: 1.6; color: #2A2820; }
+    .cap-ok a, .cap-n a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+    .cap-n { font-size: 11px; line-height: 1.5; color: #7A6E60; margin: .55rem 0 0; }
+    @media (max-width: 760px) { .cap { grid-template-columns: minmax(0, 1fr); width: auto; margin: 1.25rem 1.25rem 0; padding: 1.25rem; gap: .9rem; } .cap-t { font-size: 23px; } .cap-row button { padding: 0 12px; letter-spacing: .08em; } }
+
     /* MODAL CONTENT */
     .modal-content { display: grid; grid-template-columns: 1fr 380px; max-width: 1200px; margin: 0 auto; padding: 3.5rem 2.5rem 5rem; gap: 4rem; }
 
@@ -174,6 +190,21 @@
     <h1 class="hero-title">Luxury <em>Villas</em></h1>
     <p class="hero-sub">Architect-designed homes we have visited ourselves. Tap any villa for photos, details and price.</p>
   </div>
+
+  <section class="cap" id="portfolio">
+    <div>
+      <h2 class="cap-t">Get the full portfolio</h2>
+      <p class="cap-p">Every villa, beachfront home and development we recommend, sent to you by Benjamin.</p>
+    </div>
+    <div>
+      <form id="cap-form" onsubmit="return capSend(event)">
+        <div class="cap-row"><input id="cap-email" type="email" placeholder="Email address" aria-label="Email address" autocomplete="email" required><button type="submit">Send it to me</button></div>
+      </form>
+      <div class="cap-ok" id="cap-ok" role="status"><span>Thank you. Benjamin will email you the portfolio.</span> <a href="properties.html">See all properties now</a></div>
+      <a class="cap-wa" href="https://wa.me/529988654691?text=Hi%20Benjamin%2C%20I%27m%20looking%20at%20your%20villas%20and%20have%20a%20question." target="_blank" rel="noopener">Ask Benjamin on WhatsApp</a>
+      <p class="cap-n"><a href="privacy.html">Privacy notice</a></p>
+    </div>
+  </section>
 
   <div class="filter-wrap">
     <div class="filter-label">Filter by destination</div>
@@ -783,6 +814,15 @@
       window.open('https://wa.me/529988654691?text=' + waText, '_blank');
       document.getElementById('form-fields').style.display = 'none';
       document.getElementById('form-success').style.display = 'block';
+    }
+
+    function capSend(e) {
+      e.preventDefault();
+      const email = document.getElementById('cap-email').value.trim();
+      if (window.bdLead) bdLead({source: 'Full portfolio request (Luxury Villas page)', _subject: 'Full portfolio request', email: email, message: 'Please send me the full portfolio.'});
+      document.getElementById('cap-form').style.display = 'none';
+      document.getElementById('cap-ok').style.display = 'block';
+      return false;
     }
 
     function filterVillas(city, btn) {
