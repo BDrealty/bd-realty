@@ -1,16 +1,22 @@
 # B&D Realty — all search engines and AI assistants are welcome to read and cite this site.
 User-agent: *
 Allow: /
+Disallow: /awa-playacar-resales
 
 User-agent: GPTBot
 Allow: /
+Disallow: /awa-playacar-resales
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /awa-playacar-resales
 User-agent: PerplexityBot
 Allow: /
+Disallow: /awa-playacar-resales
 User-agent: ClaudeBot
 Allow: /
+Disallow: /awa-playacar-resales
 User-agent: Google-Extended
 Allow: /
+Disallow: /awa-playacar-resales
 
 Sitemap: https://www.bdrealty.mx/sitemap.xml
