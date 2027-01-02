@@ -16,6 +16,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" as="image" href="/videos/la-reserva-film-wide.jpg" media="(min-width: 861px)">
+  <link rel="preload" as="image" href="/videos/la-reserva-film-tall.jpg" media="(max-width: 860px)">
   <meta name="theme-color" content="#111009">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.bdrealty.mx/"}, {"@type": "ListItem", "position": 2, "name": "All properties", "item": "https://www.bdrealty.mx/properties.html"}, {"@type": "ListItem", "position": 3, "name": "Tulum", "item": "https://www.bdrealty.mx/tulum-real-estate.html"}, {"@type": "ListItem", "position": 4, "name": "La Reserva", "item": "https://www.bdrealty.mx/la-reserva-tulum.html"}]}</script>
   <link rel="alternate" hreflang="en" href="https://www.bdrealty.mx/la-reserva-tulum.html">
@@ -23,7 +25,7 @@
   <link rel="alternate" hreflang="fr" href="https://www.bdrealty.mx/fr/la-reserva-tulum.html">
   <link rel="alternate" hreflang="x-default" href="https://www.bdrealty.mx/la-reserva-tulum.html">
   <!-- bd-seo:end -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "RealEstateListing", "name": "La Reserva", "url": "https://www.bdrealty.mx/la-reserva-tulum.html", "description": "La Reserva is what Tulum promised and never delivered. Featured in Architectural Digest, it has become the reference point against which every new development in the corridor is measured — and almost none pass. Designed by Co-Lab Design Office, the Riviera Maya's most celebrated architecture studio, the project sits on 2.5 acres in Region 15 with only 22% built upon. The remaining 78% forms an 8,000 m² private jungle park — more green than almost any development in Tulum at twice the price. Architecture is unmistakable: floor-to-ceiling sliding walls, volcanic stone, warm timber, and interiors that open entirely to the canopy. Every unit has drinkable tap water via on-site reverse osmosis — still rare anywhere in the region. Amenities include a semi-Olympic pool, organic restaurant, yoga pavilions, jungle running trail, jungle library, 24/7 concierge, and full property management. The development runs as a boutique hotel, meaning owners enter a managed rental programme from day one — no setup, no operators to vet, no guesswork. Access to Naum Tulum, the sister community with private cenotes and cultural programming, is included. It is open. Guests are staying. Owners are earning. In a market full of promises, La Reserva already delivered.", "image": ["https://www.bdrealty.mx/la-reserva-1.webp", "https://www.bdrealty.mx/la-reserva-2.webp", "https://www.bdrealty.mx/la-reserva-3.webp", "https://www.bdrealty.mx/la-reserva-4.webp", "https://www.bdrealty.mx/la-reserva-5.webp"], "about": {"@type": "Place", "name": "La Reserva", "address": {"@type": "PostalAddress", "addressLocality": "Tulum", "addressRegion": "Quintana Roo", "addressCountry": "MX"}, "containedInPlace": {"@type": "Place", "name": "Region 15, Tulum"}}, "provider": {"@id": "https://www.bdrealty.mx/#organization"}, "offers": {"@type": "Offer", "price": 260000, "priceCurrency": "USD", "availability": "https://schema.org/InStock"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "RealEstateListing", "name": "La Reserva", "url": "https://www.bdrealty.mx/la-reserva-tulum.html", "description": "La Reserva is what Tulum promised and never delivered. Featured in Architectural Digest, it has become the reference point against which every new development in the corridor is measured — and almost none pass. Designed by Co-Lab Design Office, the Riviera Maya's most celebrated architecture studio, the project sits on 2.5 acres in Region 15 with only 22% built upon. At its heart is a 4,000 m² private jungle park — more green than almost any development in Tulum at twice the price. Architecture is unmistakable: floor-to-ceiling sliding walls, volcanic stone, warm timber, and interiors that open entirely to the canopy. Every unit has drinkable tap water via on-site reverse osmosis — still rare anywhere in the region. Amenities include a 19 m communal pool, organic restaurant, yoga pavilions, jungle running trail, jungle library, 24/7 concierge, and full property management. The development runs as a boutique hotel, meaning owners enter a managed rental programme from day one — no setup, no operators to vet, no guesswork. Access to Naum Tulum, the sister community with private cenotes and cultural programming, is included. It is open. Guests are staying. Owners are earning. In a market full of promises, La Reserva already delivered.", "image": ["https://www.bdrealty.mx/la-reserva-1.webp", "https://www.bdrealty.mx/la-reserva-2.webp", "https://www.bdrealty.mx/la-reserva-3.webp", "https://www.bdrealty.mx/la-reserva-4.webp", "https://www.bdrealty.mx/la-reserva-5.webp", "https://www.bdrealty.mx/lrcommon-1.webp", "https://www.bdrealty.mx/lrcommon-2.webp", "https://www.bdrealty.mx/lrcommon-3.webp"], "about": {"@type": "Place", "name": "La Reserva", "address": {"@type": "PostalAddress", "addressLocality": "Tulum", "addressRegion": "Quintana Roo", "addressCountry": "MX"}, "containedInPlace": {"@type": "Place", "name": "Region 15, Tulum"}}, "provider": {"@id": "https://www.bdrealty.mx/#organization"}, "offers": {"@type": "AggregateOffer", "lowPrice": 245000, "priceCurrency": "USD"}}</script>
   <meta name="description" content="La Reserva is what Tulum promised and never delivered. Featured in Architectural Digest, it has become the reference point against which every new…">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -157,77 +159,343 @@
       .lp-text { font-size: 19px; }
       .lp-price { font-size: 21px; }
     }
+  
+    body.lx { background: #F4F0E8; overflow-x: hidden; font-variant-numeric: lining-nums; }
+    .lx-hero::before { content: ''; position: absolute; inset: 0 0 auto 0; height: 190px; z-index: 1; background: linear-gradient(to bottom, rgba(16,14,9,.72), rgba(16,14,9,0)); pointer-events: none; }
+    .lx .bdg-cta { display: none !important; } body.lx.bdg-on { padding-bottom: 0; }
+    .lx-top { position: absolute; inset: 0 0 auto 0; z-index: 5; }
+    .lx > .lang-bar { position: absolute; inset: 0 0 auto 0; z-index: 6; background: none; padding-top: .7rem !important; }
+    .lx .lx-top { top: 1.9rem; }
+    .lx .lx-top .nav { background: none; }
+    .lx > .lang-bar .lang-btn, .lx .lx-top .nav-back { color: rgba(255,255,255,.8); }
+    .lx > .lang-bar .lang-btn.active, .lx > .lang-bar .lang-btn:hover, .lx .lx-top .nav-back:hover { color: #fff; border-bottom-color: #fff; }
+    .lx .lx-top .nav-logo { color: #fff; }
+    .lx .lx-top .nav-cta { color: #fff; border-color: rgba(255,255,255,.6); }
+    .lx .lx-top .nav-cta:hover { background: #fff; color: #17150F; }
+    .lx-hero { position: relative; height: 100vh; height: 100svh; min-height: 560px; overflow: hidden; color: #fff; background: #17150F url('/videos/la-reserva-film-wide.jpg') center / cover; }
+    .lx-hero video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .lx-hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(16,14,9,.5) 0, rgba(16,14,9,0) 26%, rgba(16,14,9,0) 48%, rgba(16,14,9,.74) 100%); pointer-events: none; }
+    .lx-hero-in { position: absolute; inset: auto 0 0 0; z-index: 2; padding: 0 clamp(1.25rem, 4vw, 4rem) clamp(1.5rem, 3.4vw, 3rem); }
+    .lx-hero h1 { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(76px, 15.5vw, 270px); line-height: .84; letter-spacing: -.035em; margin: 0 0 clamp(1.4rem, 3vw, 2.6rem) -.05em; }
+    .lx-hero-row { display: flex; justify-content: space-between; align-items: flex-end; gap: 2rem; }
+    .lx-hero-facts { font-family: 'EB Garamond', serif; font-size: clamp(17px, 1.35vw, 21px); line-height: 1.5; }
+    .lx-hero-go { display: flex; gap: 2.2rem; align-items: center; }
+    .lx-a { font-family: 'Raleway', sans-serif; font-weight: 400; font-size: 14px; letter-spacing: .02em; color: inherit; background: none; border: 0; border-bottom: 1px solid currentColor; padding: 0 0 5px; text-decoration: none; cursor: pointer; white-space: nowrap; transition: opacity .25s; }
+    .lx-a:hover { opacity: .62; }
+    .lx-pause { width: 40px; height: 40px; border: 1px solid rgba(255,255,255,.55); border-radius: 50%; background: none; cursor: pointer; position: relative; flex: none; }
+    .lx-pause::before, .lx-pause::after { content: ''; position: absolute; top: 13px; width: 2px; height: 12px; background: #fff; }
+    .lx-pause::before { left: 15px; } .lx-pause::after { right: 15px; }
+    .lx-pause.off::before { left: 15px; width: 0; height: 0; background: none; border: solid transparent; border-width: 6px 0 6px 10px; border-left-color: #fff; }
+    .lx-pause.off::after { display: none; }
+    .lx a:focus-visible, .lx button:focus-visible { outline: 2px solid #C4A77D; outline-offset: 4px; }
+
+    .lx-say { padding: clamp(6rem, 13vw, 13rem) clamp(1.25rem, 4vw, 4rem); display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(2rem, 4vw, 4rem) 1.5rem; }
+    .lx-big { font-family: 'Cormorant Garamond', serif; font-weight: 300; color: #211F19; font-size: clamp(38px, 5.6vw, 96px); line-height: 1.02; letter-spacing: -.022em; text-wrap: balance; }
+    .lx-say .lx-big { grid-column: 1 / 10; }
+    .lx-say .lx-p { grid-column: 8 / 13; }
+    .lx-p { font-family: 'EB Garamond', serif; font-size: clamp(18px, 1.35vw, 21px); line-height: 1.62; color: #3D392E; text-wrap: pretty; }
+    .lx-arch { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 0 1.5rem; }
+    .lx-arch-a { grid-column: 1 / 9; grid-row: 1; } .lx-arch-a .lx-im { aspect-ratio: 3 / 2; }
+    .lx-arch-b { grid-column: 3 / 8; grid-row: 2; align-self: start; padding-top: clamp(2rem, 4vw, 4rem); }
+    .lx-arch-c { grid-column: 9 / 13; grid-row: 1 / 3; align-self: end; margin: 38% clamp(1.25rem, 4vw, 4rem) 0 0; } .lx-arch-c .lx-im { aspect-ratio: 2 / 3; }
+    .lx-im { background: #DDD5C6; overflow: hidden; display: block; position: relative; }
+    .lx-im img, .lx-im video { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 1.6s cubic-bezier(.2,.7,.2,1); }
+    a.lx-im:hover img { transform: scale(1.025); }
+
+    .lx-quote { position: relative; margin-top: clamp(6rem, 12vw, 12rem); min-height: 92vh; display: flex; align-items: flex-end; color: #fff; background: #17150F; overflow: hidden; }
+    .lx-quote img, .lx-close img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .lx-quote::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(16,14,9,.78), rgba(16,14,9,.12) 70%); }
+    .lx-quote blockquote { position: relative; z-index: 1; padding: clamp(1.5rem, 4vw, 4rem); max-width: 1180px; }
+    .lx-quote .lx-big { color: #fff; font-style: italic; }
+    .lx-quote cite { display: block; margin-top: 1.6rem; font-family: 'EB Garamond', serif; font-style: normal; font-size: 19px; }
+
+    .lx-res-h { padding: clamp(6rem, 11vw, 11rem) clamp(1.25rem, 4vw, 4rem) clamp(3rem, 5vw, 5rem); display: flex; justify-content: space-between; align-items: flex-end; gap: 2rem 4rem; flex-wrap: wrap; }
+    .lx-idx { display: flex; flex-wrap: wrap; gap: .3rem 1.7rem; }
+    .lx-idx a { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(26px, 2.3vw, 36px); font-variant-numeric: lining-nums; color: #211F19; text-decoration: none; border-bottom: 1px solid transparent; transition: border-color .25s, color .25s; }
+    .lx-idx a:hover { color: #8A6A48; border-color: #8A6A48; }
+    .lx-r { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 1.5rem; margin-bottom: clamp(7rem, 13vw, 13rem); scroll-margin-top: 0; }
+    .lx-pics { grid-column: 1 / 9; grid-row: 1; display: grid; grid-template-columns: 5fr 7fr; gap: 1.5rem; align-items: end; }
+    .lx-pics .lx-main { grid-column: 1 / 3; height: min(86vh, 62vw); }
+    .lx-pics .lx-tall { aspect-ratio: 5 / 7; margin-left: clamp(1.25rem, 4vw, 4rem); }
+    .lx-pics .lx-wide { aspect-ratio: 8 / 5; align-self: start; }
+    .lx-info { grid-column: 9 / 13; grid-row: 1; padding: 0 clamp(1.25rem, 4vw, 4rem) 0 clamp(.5rem, 1.6vw, 1.8rem); }
+    .lx-stick { position: sticky; top: 6vh; }
+    .lx-r.r .lx-pics { grid-column: 5 / 13; } .lx-r.r .lx-info { grid-column: 1 / 5; padding: 0 clamp(.5rem, 1.6vw, 1.8rem) 0 clamp(1.25rem, 4vw, 4rem); }
+    .lx-r.r .lx-pics { grid-template-columns: 7fr 5fr; } .lx-r.r .lx-tall { order: 2; margin: 0 clamp(1.25rem, 4vw, 4rem) 0 0; } .lx-r.r .lx-wide { order: 1; }
+    .lx-code { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(110px, 14vw, 250px); line-height: .8; letter-spacing: -.045em; font-variant-numeric: lining-nums; color: #211F19; margin: 0 0 clamp(1.4rem, 2.4vw, 2.4rem) -.04em; }
+    .lx-type { font-family: 'EB Garamond', serif; font-size: clamp(22px, 1.9vw, 30px); line-height: 1.2; color: #211F19; }
+    .lx-price { font-family: 'EB Garamond', serif; font-size: clamp(22px, 1.9vw, 30px); line-height: 1.2; color: #8A6A48; margin-top: .25rem; font-variant-numeric: lining-nums; }
+    .lx-info .lx-p { margin-top: 1.5rem; font-size: clamp(17px, 1.2vw, 19px); }
+    .lx-info ul { list-style: none; margin: 1.6rem 0 0; padding: 0; }
+    .lx-info li { font-size: 14px; font-weight: 400; line-height: 1.4; color: #4E493C; padding: .62rem 0; border-top: 1px solid #DCD4C4; font-variant-numeric: lining-nums; }
+    .lx-info li:last-child { border-bottom: 1px solid #DCD4C4; }
+    .lx-info .lx-a { display: inline-block; margin-top: 1.9rem; color: #211F19; }
+    .lx-note { margin-top: 1.2rem; font-size: 13px; font-weight: 400; line-height: 1.5; color: #756E5E; }
+    .lx-full { position: relative; grid-column: 1 / 13; height: 100vh; height: 100svh; min-height: 560px; color: #fff; }
+    .lx-full::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(16,14,9,.76), rgba(16,14,9,0) 52%); pointer-events: none; }
+    .lx-full .lx-im { position: absolute; inset: 0; }
+    .lx-full-in { position: absolute; z-index: 1; inset: auto 0 0 0; padding: clamp(1.5rem, 4vw, 4rem); display: flex; justify-content: space-between; align-items: flex-end; gap: 2rem; pointer-events: none; }
+    .lx-full .lx-code { color: #fff; margin-bottom: 0; font-size: clamp(130px, 22vw, 400px); }
+    .lx-full .lx-type, .lx-full .lx-price { color: #fff; text-align: right; }
+    .lx-r.full .lx-pics, .lx-r.full .lx-info { grid-row: 2; }
+    .lx-r.full .lx-pics { align-items: start; } .lx-r.full .lx-info .lx-p { margin-top: 0; }
+
+    .lx-life { background: #17150F; color: #EFE9DC; }
+    .lx-life > .lx-im { height: 100vh; }
+    .lx-life-t { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 2rem 1.5rem; padding: clamp(4rem, 9vw, 9rem) clamp(1.25rem, 4vw, 4rem); }
+    .lx-life-t .lx-big { grid-column: 1 / 7; color: #F4F0E8; } .lx-life-t .lx-p { grid-column: 8 / 13; color: #D8D0BF; }
+    .lx-set { display: grid; grid-template-columns: 7fr 4fr; gap: 1.5rem; padding: 0 clamp(1.25rem, 4vw, 4rem) clamp(5rem, 10vw, 10rem); align-items: end; }
+    .lx-set figure { margin: 0; } .lx-set figcaption { font-family: 'EB Garamond', serif; font-size: 19px; margin-top: .8rem; color: #EFE9DC; }
+    .lx-set figure:nth-child(1) .lx-im, .lx-set figure:nth-child(3) .lx-im { aspect-ratio: 8 / 5; } .lx-set figure:nth-child(2) .lx-im { aspect-ratio: 5 / 7; }
+    .lx-set figure:nth-child(3) { grid-column: 1 / 3; margin-left: 25%; margin-top: 2rem; }
+    .lx-close { position: relative; min-height: 100vh; display: flex; align-items: flex-end; background: #17150F; overflow: hidden; }
+    .lx-close::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(16,14,9,.82), rgba(16,14,9,.05) 62%); }
+    .lx-close .lx-big { position: relative; z-index: 1; color: #fff; padding: clamp(1.5rem, 4vw, 4rem); max-width: 26em; font-size: clamp(32px, 3.7vw, 62px); line-height: 1.08; }
+
+    .lx-why { padding: clamp(6rem, 12vw, 12rem) clamp(1.25rem, 4vw, 4rem); display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 2.5rem 1.5rem; }
+    .lx-why-t { grid-column: 1 / 9; } .lx-why-t .lx-big { font-size: clamp(30px, 3.5vw, 58px); line-height: 1.14; letter-spacing: -.012em; margin-top: 1.4rem; }
+    .lx-why-h { font-family: 'EB Garamond', serif; font-weight: 400; font-size: clamp(20px, 1.6vw, 25px); color: #8A6A48; }
+    .lx-why-b { grid-column: 10 / 13; align-self: end; }
+    .lx-why-b img { width: 84px; height: 84px; border-radius: 50%; object-fit: cover; display: block; }
+    .lx-why-b b { display: block; font-family: 'EB Garamond', serif; font-weight: 400; font-size: 22px; color: #211F19; margin: 1rem 0 .1rem; }
+    .lx-why-b span { font-size: 14px; font-weight: 400; color: #6B6452; }
+    .lx-why-b a { display: table; margin-top: 1.2rem; white-space: normal; line-height: 1.5; color: #211F19; }
+    .lx-ask { display: grid; grid-template-columns: 5fr 7fr; background: #E9E2D4; }
+    .lx-ask > .lx-im { min-height: 760px; } .lx-ask > .lx-im img { position: absolute; inset: 0; }
+    .lx-ask-f { padding: clamp(3rem, 7vw, 7rem) clamp(1.25rem, 6vw, 7rem); display: grid; gap: clamp(3.5rem, 5vw, 5rem); align-content: center; }
+    .lx-ask h2 { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(38px, 4vw, 66px); line-height: 1.02; letter-spacing: -.02em; color: #211F19; }
+    .lx-ask .lx-p { margin-top: .8rem; }
+    .lx .lx-ask .lp-form { border: 0; padding: 0; margin-top: 1.8rem; display: grid; grid-template-columns: 1fr 1fr; gap: 1.3rem 1.8rem; }
+    .lx .lx-ask .lp-form input, .lx .lx-ask .lp-form textarea { background: none; border: 0; border-bottom: 1px solid #A89D87; border-radius: 0; padding: .7rem 0; font-size: 16px; font-weight: 400; }
+    .lx .lx-ask .lp-form ::placeholder { color: #6B6452; opacity: 1; }
+    .lx .lx-ask .lp-form input:focus, .lx .lx-ask .lp-form textarea:focus { outline: 0; border-bottom-color: #211F19; box-shadow: 0 1px 0 #211F19; }
+    .lx .lx-ask .lp-form textarea { grid-column: 1 / 3; min-height: 56px; }
+    .lx .lx-ask .lp-form button { background: #211F19; border: 0; color: #F4F0E8; font-size: 14px; letter-spacing: .03em; text-transform: none; padding: 17px 26px; font-weight: 400; }
+    .lx .lx-ask .lp-form button:hover { background: #8A6A48; }
+    .lx-wa { display: inline-block; margin-top: 1.6rem; color: #211F19; }
+    .lx-where { padding: clamp(6rem, 10vw, 10rem) clamp(1.25rem, 4vw, 4rem) clamp(3rem, 5vw, 5rem); display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 2rem 1.5rem; }
+    .lx-where > div { grid-column: 1 / 5; } .lx-where iframe { grid-column: 5 / 13; width: 100%; height: 62vh; min-height: 380px; border: 0; filter: grayscale(1) sepia(.18) contrast(.94); background: #E8E2D6; }
+    .lx-where h2 { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(38px, 4vw, 66px); line-height: 1.02; letter-spacing: -.02em; color: #211F19; }
+    .lx-where ul { list-style: none; padding: 0; margin: 1.8rem 0 0; } .lx-where li { font-family: 'EB Garamond', serif; font-size: 18px; line-height: 1.35; color: #3D392E; padding: .5rem 0; }
+    .lx .lp-crumbs, .lx .lp-more, .lx .pg-related, .lx .lg { max-width: none; margin-left: 0; margin-right: 0; padding-left: clamp(1.25rem, 4vw, 4rem); padding-right: clamp(1.25rem, 4vw, 4rem); }
+    .lx .lp-crumbs { padding-top: 0; padding-bottom: 2.5rem; font-size: 12px; letter-spacing: .04em; text-transform: none; }
+    .lx-dlg { border: 0; padding: 0; background: #0D0C09; max-width: none; max-height: none; width: 100vw; height: 100vh; height: 100dvh; }
+    .lx-dlg::backdrop { background: #0D0C09; }
+    .lx-dlg video { width: 100%; height: 100%; object-fit: contain; display: block; }
+    .lx-dlg button { position: absolute; top: 1.4rem; right: 1.6rem; z-index: 2; color: #fff; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .lx.js .lx-hero h1, .lx.js .lx-hero-row { animation: lx-up 1.5s cubic-bezier(.16,.8,.24,1) both .25s; } .lx.js .lx-hero-row { animation-delay: .6s; }
+      @keyframes lx-up { from { opacity: 0; transform: translateY(34px); } }
+      .lx.js .lx-rv { opacity: 0; transform: translateY(30px); transition: opacity 1.2s ease, transform 1.4s cubic-bezier(.16,.8,.24,1); }
+      .lx.js .lx-rv.in { opacity: 1; transform: none; }
+      .lx.js .lx-zm img { transform: scale(1.09); transition: transform 2.4s cubic-bezier(.16,.8,.24,1); } .lx.js .lx-zm.in img { transform: none; }
+    }
+    @media (max-width: 860px) {
+      .lx-hero { background-image: url('/videos/la-reserva-film-tall.jpg'); }
+      .lx-hero h1 { font-size: 25vw; }
+      .lx-hero-row { flex-direction: column; align-items: flex-start; gap: 1.4rem; } .lx-hero-go { gap: 1.5rem; width: 100%; flex-wrap: wrap; } .lx-pause { margin-left: auto; }
+      .lx-say, .lx-arch, .lx-life-t, .lx-why, .lx-where { display: block; }
+      .lx-say .lx-p, .lx-life-t .lx-p { margin-top: 1.8rem; }
+      .lx-arch-b { padding: 1.8rem 1.25rem 0; } .lx-arch-c { margin: 2.4rem 1.25rem 0 32%; }
+      .lx-quote { min-height: 82vh; } .lx-quote img { object-position: 70% 50%; }
+      .lx-r, .lx-r.r { display: flex; flex-direction: column; gap: 1.6rem; margin-bottom: 6.5rem; }
+      .lx-r .lx-info, .lx-r.r .lx-info { padding: 0 1.25rem; } .lx-stick { position: static; }
+      .lx-pics, .lx-r.r .lx-pics { grid-template-columns: 2fr 3fr; gap: .5rem; } .lx-pics .lx-main { height: 118vw; }
+      .lx-pics .lx-tall, .lx-r.r .lx-tall { margin: 0; order: 0; aspect-ratio: 3 / 4; } .lx-pics .lx-wide, .lx-r.r .lx-wide { aspect-ratio: auto; height: 100%; }
+      .lx-code { font-size: 38vw; margin-top: .4rem; } .lx-full .lx-code { font-size: 46vw; }
+      .lx-full { height: 88vh; height: 88svh; } .lx-full-in { flex-direction: column; align-items: flex-start; gap: 1.2rem; padding: 1.5rem 1.25rem; } .lx-full .lx-type, .lx-full .lx-price { text-align: left; }
+      .lx-life > .lx-im { height: 78vh; }
+      .lx-set { grid-template-columns: 1fr; gap: 2.2rem; } .lx-set figure:nth-child(2) { margin-left: 24%; } .lx-set figure:nth-child(3) { grid-column: auto; margin: 0; }
+      .lx-close { min-height: 86vh; }
+      .lx-why-b { margin-top: 3rem; }
+      .lx-ask { grid-template-columns: 1fr; } .lx-ask > .lx-im { min-height: 0; aspect-ratio: 1; } .lx .lx-ask .lp-form { grid-template-columns: 1fr; } .lx .lx-ask .lp-form textarea { grid-column: auto; }
+      .lx-where iframe { margin-top: 2.2rem; height: 56vh; }
+    }
   </style>
   <link rel="stylesheet" href="site.css?v=b03eec4b">
 </head>
-<body>
+<body class="lx">
   <div class="lang-bar"><a class="lang-btn active" href="la-reserva-tulum.html" hreflang="en">EN</a><a class="lang-btn" href="es/la-reserva-tulum.html" hreflang="es">ES</a><a class="lang-btn" href="fr/la-reserva-tulum.html" hreflang="fr">FR</a></div>
 
+  <div class="lx-top">
   <nav class="nav">
     <a href="index.html" class="nav-back">&larr; Home</a>
     <a href="index.html" class="nav-logo">B &amp; D</a>
     <div class="nav-right"><a href="https://wa.me/529988654691?text=Hi%20Benjamin%2C%20I%27d%20like%20to%20talk%20about%20property%20in%20the%20Riviera%20Maya." class="nav-cta" target="_blank" rel="noopener">Talk to us</a></div>
   </nav>
+  </div>
+  <header class="lx-hero">
+    <video id="lx-film" data-wide="/videos/la-reserva-film-wide.mp4" data-tall="/videos/la-reserva-film-tall.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <div class="lx-hero-in">
+      <h1>La Reserva</h1>
+      <div class="lx-hero-row">
+        <div class="lx-hero-facts"><div>Architecture by Co-Lab Design Office</div><div>From $245,000 USD · Studios to 3 Bedrooms</div></div>
+        <div class="lx-hero-go">
+          <a class="lx-a" href="#residences">The residences</a>
+          <a class="lx-a" href="#lp-bro">Brochure</a>
+          <button class="lx-a" id="lx-watch" type="button">Watch the film</button>
+          <button class="lx-pause" id="lx-pause" type="button" aria-label="Pause or play the film"></button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <dialog class="lx-dlg" id="lx-dlg"><button class="lx-a" type="button">Close</button><video data-src="/videos/la-reserva-tulum.mp4" controls playsinline preload="none"></video></dialog>
 
+  <section class="lx-say">
+    <p class="lx-big lx-rv">La Reserva is what Tulum promised and never delivered.</p>
+    <p class="lx-p lx-rv">Featured in Architectural Digest, it has become the reference point against which every new development in the corridor is measured — and almost none pass.</p>
+  </section>
+  <section class="lx-arch">
+    <div class="lx-arch-a"><div class="lx-im lx-zm"><img src="lrx-lobby.webp" alt="La Reserva" loading="lazy" decoding="async"></div></div>
+    <p class="lx-p lx-arch-b lx-rv">Designed by Co-Lab Design Office, the Riviera Maya's most celebrated architecture studio, the project sits on 2.5 acres in Region 15 with only 22% built upon. At its heart is a 4,000 m² private jungle park — more green than almost any development in Tulum at twice the price. Architecture is unmistakable: floor-to-ceiling sliding walls, volcanic stone, warm timber, and interiors that open entirely to the canopy. Every unit has drinkable tap water via on-site reverse osmosis — still rare anywhere in the region.</p>
+    <div class="lx-arch-c lx-rv"><div class="lx-im"><img src="lrx-stairs.webp" alt="La Reserva" loading="lazy" decoding="async"></div></div>
+  </section>
+  <section class="lx-quote">
+    <img src="lrx-jungle.webp" alt="La Reserva" loading="lazy" decoding="async">
+    <blockquote class="lx-rv"><p class="lx-big">True luxury lies in pause, privacy and reconnection with one’s surroundings.</p><cite>Architectural Digest</cite></blockquote>
+  </section>
+
+  <section id="residences">
+    <div class="lx-res-h"><h2 class="lx-big">Residences for sale</h2><nav class="lx-idx" aria-label="Residences for sale"><a href="#9b">9B</a><a href="#8">8</a><a href="#7b">7B</a><a href="#3">3</a><a href="#4a">4A</a><a href="#2d">2D</a><a href="#1a">1A</a></nav></div>
+      <article class="lx-r" id="9b">
+        <div class="lx-pics">
+          <a class="lx-im lx-main lx-zm" href="la-reserva-unit-9b-tulum.html"><img src="lrx-9b-1.webp" alt="La Reserva Unit 9B" loading="lazy" decoding="async"></a>
+          <a class="lx-im lx-tall lx-rv" href="la-reserva-unit-9b-tulum.html"><img src="lrx-9b-2.webp" alt="La Reserva Unit 9B" loading="lazy" decoding="async"></a>
+          <a class="lx-im lx-wide lx-rv" href="la-reserva-unit-9b-tulum.html"><img src="lrx-9b-3.webp" alt="La Reserva Unit 9B" loading="lazy" decoding="async"></a>
+        </div>
+        <div class="lx-info"><div class="lx-stick">
+            <h3 class="lx-code" aria-label="La Reserva Unit 9B">9B</h3><div class="lx-type">3 Bedroom Mezzanine Penthouse</div><div class="lx-price">$1,200,000 USD</div>
+            <p class="lx-p">A three-bedroom mezzanine penthouse in La Reserva, Tulum. Private stairs lead to a double-height living room with a mezzanine above the kitchen, behind bamboo screens with climbing plants. The terrace has an outdoor kitchen, a private pool, an outdoor shower and sunset views.</p>
+            <ul><li>Total: 305.50 m² (3,288 sq ft)</li><li>Immediate delivery</li><li>Interior: 181.20 m² (1,950 sq ft)</li><li>Exterior: 109.55 m² (1,179 sq ft)</li><li>Private pool: 11.64 m² (125 sq ft)</li><li>Separate storage room: 3.11 m² (33 sq ft)</li></ul>
+            <a class="lx-a" href="la-reserva-unit-9b-tulum.html">View the residence</a>
+        </div></div>
+      </article>
+      <article class="lx-r full" id="8">
+        <div class="lx-full"><a class="lx-im lx-zm" href="la-reserva-unit-8-tulum.html"><img src="lrx-8-1.webp" alt="La Reserva Unit 8" loading="lazy" decoding="async"></a><div class="lx-full-in"><h3 class="lx-code" aria-label="La Reserva Unit 8">8</h3><div><div class="lx-type">3 Bedroom Mezzanine Penthouse</div><div class="lx-price">$849,000 USD</div></div></div></div>
+        <div class="lx-pics">
+          <a class="lx-im lx-tall lx-rv" href="la-reserva-unit-8-tulum.html"><video data-loop="/videos/la-reserva-unit-8-loop.mp4" poster="/videos/la-reserva-unit-8-loop.jpg" muted loop playsinline preload="none" aria-label="La Reserva Unit 8"></video></a>
+          <a class="lx-im lx-wide lx-rv" href="la-reserva-unit-8-tulum.html"><img src="lrx-8-3.webp" alt="La Reserva Unit 8" loading="lazy" decoding="async"></a>
+        </div>
+        <div class="lx-info"><div class="lx-stick">
+            <p class="lx-p">A three-bedroom mezzanine penthouse in La Reserva, Tulum. The living room has windows 6 m high, and the stairs lead up to a mezzanine overlooking it and the private park. Outside there is a private pool, an outdoor kitchen and an outdoor shower. The main bedroom is on the second floor.</p>
+            <ul><li>Total: 249.20 m² (2,682 sq ft)</li><li>Immediate delivery</li><li>Interior: 160.78 m² (1,731 sq ft)</li><li>Exterior: 76.72 m² (826 sq ft)</li><li>Private pool: 8.59 m² (92 sq ft)</li><li>Separate storage room: 3.11 m² (33 sq ft)</li></ul>
+            <a class="lx-a" href="la-reserva-unit-8-tulum.html">View the residence</a>
+        </div></div>
+      </article>
+      <article class="lx-r r" id="7b">
+        <div class="lx-pics">
+          <a class="lx-im lx-main lx-zm" href="la-reserva-unit-7b-tulum.html"><img src="lrx-7b-1.webp" alt="La Reserva Unit 7B" loading="lazy" decoding="async"></a>
+          <a class="lx-im lx-tall lx-rv" href="la-reserva-unit-7b-tulum.html"><img src="lrx-7b-2.webp" alt="La Reserva Unit 7B" loading="lazy" decoding="async"></a>
+          <a class="lx-im lx-wide lx-rv" href="la-reserva-unit-7b-tulum.html"><img src="lr7b-3.webp" alt="La Reserva Unit 7B" loading="lazy" decoding="async"></a>
+        </div>
+        <div class="lx-info"><div class="lx-stick">
+            <h3 class="lx-code" aria-label="La Reserva Unit 7B">7B</h3><div class="lx-type">3 Bedroom Garden Mezzanine</div><div class="lx-price">$749,000 USD</div>
+            <p class="lx-p">A three-bedroom garden residence with a mezzanine in La Reserva, Tulum. The living room has windows 6 m high, and the stairs lead up to a mezzanine overlooking the front garden and private pool. All the bedrooms look onto a private back garden, and the main bedroom is on the second floor.</p>
+            <ul><li>Total: 259.49 m² (2,793 sq ft)</li><li>Immediate delivery</li><li>Interior: 156.41 m² (1,684 sq ft)</li><li>Exterior: 85.39 m² (919 sq ft)</li><li>Private pool: 14.58 m² (157 sq ft)</li><li>Separate storage room: 3.11 m² (33 sq ft)</li></ul>
+            <a class="lx-a" href="la-reserva-unit-7b-tulum.html">View the residence</a>
+        </div></div>
+      </article>
+      <article class="lx-r full" id="3">
+        <div class="lx-full"><a class="lx-im lx-zm" href="la-reserva-unit-3-tulum.html"><img src="lrx-3-1.webp" alt="La Reserva Unit 3" loading="lazy" decoding="async"></a><div class="lx-full-in"><h3 class="lx-code" aria-label="La Reserva Unit 3">3</h3><div><div class="lx-type">2 Bedroom Garden</div><div class="lx-price">$550,000 USD</div></div></div></div>
+        <div class="lx-pics">
+          <a class="lx-im lx-tall lx-rv" href="la-reserva-unit-3-tulum.html"><img src="lr3-6.webp" alt="La Reserva Unit 3" loading="lazy" decoding="async"></a>
+          <a class="lx-im lx-wide lx-rv" href="la-reserva-unit-3-tulum.html"><img src="lr3-2.webp" alt="La Reserva Unit 3" loading="lazy" decoding="async"></a>
+        </div>
+        <div class="lx-info"><div class="lx-stick">
+            <p class="lx-p">A two-bedroom garden residence in La Reserva, Tulum. Slide the windows open and the living room, sun deck, pool and garden become one private space. Both bedrooms look out over the private back garden.</p>
+            <ul><li>Total: 219.33 m² (2,361 sq ft)</li><li>Immediate delivery</li><li>Interior: 121.17 m² (1,304 sq ft)</li><li>Exterior: 83.50 m² (899 sq ft)</li><li>Private pool: 11.55 m² (124 sq ft)</li><li>Separate storage room: 3.11 m² (33 sq ft)</li></ul>
+            <a class="lx-a" href="la-reserva-unit-3-tulum.html">View the residence</a>
+        </div></div>
+      </article>
+      <article class="lx-r" id="4a">
+        <div class="lx-pics">
+          <a class="lx-im lx-main lx-zm" href="la-reserva-unit-4a-tulum.html"><img src="lrx-4a-1.webp" alt="La Reserva Unit 4A" loading="lazy" decoding="async"></a>
+          <a class="lx-im lx-tall lx-rv" href="la-reserva-unit-4a-tulum.html"><img src="lrx-4a-2.webp" alt="La Reserva Unit 4A" loading="lazy" decoding="async"></a>
+          <a class="lx-im lx-wide lx-rv" href="la-reserva-unit-4a-tulum.html"><img src="lr4b-2.webp" alt="La Reserva Unit 4A" loading="lazy" decoding="async"></a>
+        </div>
+        <div class="lx-info"><div class="lx-stick">
+            <h3 class="lx-code" aria-label="La Reserva Unit 4A">4A</h3><div class="lx-type">2 Bedroom Penthouse</div><div class="lx-price">$499,000 USD</div>
+            <p class="lx-p">A two-bedroom penthouse in La Reserva, Tulum, with private access by spiral stairs and two terraces. The first sits behind bamboo screens. The living room opens with sliding windows onto the second, with its sun deck and private pool. It has a built-in couch and plenty of storage.</p>
+            <ul><li>Total: 204.26 m² (2,199 sq ft)</li><li>Immediate delivery</li><li>Interior: 106.70 m² (1,149 sq ft)</li><li>Exterior: 86.39 m² (930 sq ft)</li><li>Private pool: 8.06 m² (87 sq ft)</li><li>Separate storage room: 3.11 m² (33 sq ft)</li></ul>
+            <a class="lx-a" href="la-reserva-unit-4a-tulum.html">View the residence</a><p class="lx-note">Photos of the residence show penthouse 4B, the same type of residence.</p>
+        </div></div>
+      </article>
+      <article class="lx-r r" id="2d">
+        <div class="lx-pics">
+          <a class="lx-im lx-main lx-zm" href="la-reserva-unit-2d-tulum.html"><img src="lrx-2d-1.webp" alt="La Reserva Unit 2D" loading="lazy" decoding="async"></a>
+          <a class="lx-im lx-tall lx-rv" href="la-reserva-unit-2d-tulum.html"><img src="lrx-2d-2.webp" alt="La Reserva Unit 2D" loading="lazy" decoding="async"></a>
+          <a class="lx-im lx-wide lx-rv" href="la-reserva-unit-2d-tulum.html"><img src="lr2e-2.webp" alt="La Reserva Unit 2D" loading="lazy" decoding="async"></a>
+        </div>
+        <div class="lx-info"><div class="lx-stick">
+            <h3 class="lx-code" aria-label="La Reserva Unit 2D">2D</h3><div class="lx-type">1 Bedroom</div><div class="lx-price">$322,000 USD</div>
+            <p class="lx-p">A one-bedroom garden residence on the ground floor of La Reserva, Tulum, close to the side entrance. The front garden looks out over the shared garden and pool, and the bedroom opens onto its own private back garden.</p>
+            <ul><li>Total: 109.49 m² (1,179 sq ft)</li><li>Immediate delivery</li><li>Interior: 62.30 m² (671 sq ft)</li><li>Exterior: 44.08 m² (474 sq ft)</li><li>Separate storage room: 3.11 m² (33 sq ft)</li></ul>
+            <a class="lx-a" href="la-reserva-unit-2d-tulum.html">View the residence</a><p class="lx-note">Interior photos show residence 2E, the same type of residence.</p>
+        </div></div>
+      </article>
+      <article class="lx-r" id="1a">
+        <div class="lx-pics">
+          <a class="lx-im lx-main lx-zm" href="la-reserva-unit-1a-tulum.html"><img src="lr1b-4.webp" alt="La Reserva Unit 1A" loading="lazy" decoding="async"></a>
+          <a class="lx-im lx-tall lx-rv" href="la-reserva-unit-1a-tulum.html"><img src="lr1b-7.webp" alt="La Reserva Unit 1A" loading="lazy" decoding="async"></a>
+          <a class="lx-im lx-wide lx-rv" href="la-reserva-unit-1a-tulum.html"><img src="lr1b-1.webp" alt="La Reserva Unit 1A" loading="lazy" decoding="async"></a>
+        </div>
+        <div class="lx-info"><div class="lx-stick">
+            <h3 class="lx-code" aria-label="La Reserva Unit 1A">1A</h3><div class="lx-type">Studio</div><div class="lx-price">$245,000 USD</div>
+            <p class="lx-p">A studio with a jungle view in La Reserva, Tulum. You arrive by a spiral staircase, and bamboo screens and planters give the front door an extra layer of privacy. The kitchen is fully equipped, and the living and sleeping room has 3 m ceilings and floor-to-ceiling windows facing the sunset.</p>
+            <ul><li>Total: 55.18 m² (594 sq ft)</li><li>Immediate delivery</li><li>Interior: 44.00 m² (474 sq ft)</li><li>Exterior: 8.07 m² (87 sq ft)</li><li>Separate storage room: 3.11 m² (33 sq ft)</li></ul>
+            <a class="lx-a" href="la-reserva-unit-1a-tulum.html">View the residence</a><p class="lx-note">Interior photos show studio 1B, the same type of residence.</p>
+        </div></div>
+      </article>
+  </section>
+
+  <section class="lx-life">
+    <div class="lx-im lx-zm"><img src="lrx-pool.webp" alt="La Reserva" loading="lazy" decoding="async"></div>
+    <div class="lx-life-t"><h2 class="lx-big">Life at La Reserva</h2><p class="lx-p">Amenities include a 19 m communal pool, organic restaurant, yoga pavilions, jungle running trail, jungle library, 24/7 concierge, and full property management. The development runs as a boutique hotel, meaning owners enter a managed rental programme from day one — no setup, no operators to vet, no guesswork. Access to Naum Tulum, the sister community with private cenotes and cultural programming, is included.</p></div>
+    <div class="lx-set"><figure class="lx-rv"><div class="lx-im"><img src="lrx-restaurant.webp" alt="La Reserva, Organic restaurant" loading="lazy" decoding="async"></div><figcaption>Organic restaurant</figcaption></figure><figure class="lx-rv"><div class="lx-im"><img src="lrx-lounger.webp" alt="La Reserva, 19 m communal pool" loading="lazy" decoding="async"></div><figcaption>19 m communal pool</figcaption></figure><figure class="lx-rv"><div class="lx-im"><img src="lrx-fire.webp" alt="La Reserva, Fire pit" loading="lazy" decoding="async"></div><figcaption>Fire pit</figcaption></figure></div>
+  </section>
+  <section class="lx-close"><img src="lrx-aerial-fire.webp" alt="La Reserva" loading="lazy" decoding="async"><p class="lx-big lx-rv">It is open. Guests are staying. Owners are earning. In a market full of promises, La Reserva already delivered.</p></section>
+
+  <section class="lx-why">
+    <div class="lx-why-t"><h2 class="lx-why-h">Why we recommend it</h2><p class="lx-big lx-rv">This is the development we show buyers who have been burned before. It is delivered, operating, and performing — with a design pedigree and press profile that commands genuine rental premiums. The remaining units will not last.</p></div>
+    <div class="lx-why-b"><img src="benjamin.jpg" alt="Benjamin Brasher"><b>Benjamin Brasher</b><span>B &amp; D Realty · Riviera Maya</span><a class="lx-a" href="la-reserva-tulum-the-art-of-refusing-to-settle.html">La Reserva Tulum: The Art of Refusing to Settle</a></div>
+  </section>
+
+  <section class="lx-ask">
+    <div class="lx-im"><img src="lrx-tray.webp" alt="La Reserva" loading="lazy" decoding="async"></div>
+    <div class="lx-ask-f">
+      <div id="lp-bro">
+        <h2>Download the brochure</h2>
+        <p class="lx-p">Get the full property brochure as a PDF, straight away.</p>
+        <form class="lp-form" id="lp-bro-form" onsubmit="return lpBro(event)">
+          <input id="lp-bro-name" placeholder="Your name" required autocomplete="name">
+          <input id="lp-bro-email" type="email" placeholder="Email address" required autocomplete="email">
+          <input id="lp-bro-phone" type="tel" placeholder="Phone / WhatsApp" autocomplete="tel" pattern=".*([0-9].*){8,}" required>
+          <button type="submit">Get the brochure</button>
+        </form>
+        <div class="lp-bro-ok" id="lp-bro-ok">Your brochure is downloading.<br><a id="lp-bro-again" href="/brochures/la-reserva-tulum.pdf" download="La-Reserva-Tulum_BD-Realty.pdf" target="_blank" rel="noopener">Download it again</a></div>
+      </div>
+      <div>
+        <h2>Request full information</h2>
+        <form class="lp-form" id="lp-form" onsubmit="return lpSend(event)">
+          <input id="lp-name" placeholder="Your name" aria-label="Your name" autocomplete="name" required>
+          <input id="lp-email" type="email" placeholder="Email address" aria-label="Email address" autocomplete="email" required>
+          <input id="lp-phone" type="tel" placeholder="Phone / WhatsApp" aria-label="Phone / WhatsApp" autocomplete="tel">
+          <textarea id="lp-msg" placeholder="Any questions, preferred visit dates, financing needs…" aria-label="Any questions, preferred visit dates, financing needs…"></textarea>
+          <button type="submit">Send Request</button>
+        </form>
+        <div class="lp-ok" id="lp-ok">Thank you — we'll be in touch shortly.</div>
+        <a class="lx-a lx-wa" href="https://wa.me/529988654691?text=Hi%20Benjamin%2C%20I%27m%20interested%20in%20La%20Reserva%20%28Tulum%29.%20Could%20we%20schedule%20a%20visit%3F" target="_blank" rel="noopener">Book a viewing on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="lx-where">
+    <div><h2>Region 15, Tulum</h2><ul><li>Featured in Architectural Digest</li><li>Co-Lab Design Office · Award-winning</li><li>4,000 m² private jungle park</li><li>19 m communal pool · Organic restaurant</li><li>Hotel-managed rentals from day one</li><li>Naum Tulum cenote access included</li></ul></div>
+    <iframe src="https://www.google.com/maps?q=Region%2015%2C%20Tulum%2C%20Quintana%20Roo%2C%20Mexico&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map: Region 15, Tulum"></iframe>
+  </section>
   <div class="lp-crumbs"><a href="properties.html">All properties</a> / <a href="tulum-real-estate.html">Tulum</a> / <span>La Reserva</span></div>
-  <div class="lp-mosaic"><a class="lp-ph lp-ph-main" href="#photos" data-bg="la-reserva-1.webp" aria-label="La Reserva — photo 1"></a><a class="lp-ph" href="#photos" data-bg="la-reserva-2.webp" aria-label="La Reserva — photo 2"></a><a class="lp-ph" href="#photos" data-bg="la-reserva-3.webp" aria-label="La Reserva — photo 3"></a><a class="lp-ph" href="#photos" data-bg="la-reserva-4.webp" aria-label="La Reserva — photo 4"></a><a class="lp-ph" href="#photos" data-bg="la-reserva-5.webp" aria-label="La Reserva — photo 5"></a></div>
 
-  <div class="lp-head">
-    <div>
-      <div class="lp-eyebrow">Tulum</div>
-      <h1 class="lp-title">La Reserva</h1>
-      <div class="lp-tags"><span class="lp-tag">Development</span></div>
-    </div>
-    <div class="lp-price">Studios from $260,000 · 1-Beds Sold Out · 2-Beds from $550,000 · 3-Beds from $730,000–$1.3M</div>
-  </div>
-  <div class="lp-specs"><span>Studios</span><span class="lp-sep"> · </span><span>1–3 Bed</span><span class="lp-sep"> · </span><span>Delivered &amp; Operating</span></div>
-
-  <div class="lp-main">
-    <div>
-        <section class="lp-sec">
-          <h2 class="lp-h">About this property</h2>
-          <p class="lp-text">La Reserva is what Tulum promised and never delivered. Featured in Architectural Digest, it has become the reference point against which every new development in the corridor is measured — and almost none pass. Designed by Co-Lab Design Office, the Riviera Maya's most celebrated architecture studio, the project sits on 2.5 acres in Region 15 with only 22% built upon. The remaining 78% forms an 8,000 m² private jungle park — more green than almost any development in Tulum at twice the price. Architecture is unmistakable: floor-to-ceiling sliding walls, volcanic stone, warm timber, and interiors that open entirely to the canopy. Every unit has drinkable tap water via on-site reverse osmosis — still rare anywhere in the region. Amenities include a semi-Olympic pool, organic restaurant, yoga pavilions, jungle running trail, jungle library, 24/7 concierge, and full property management. The development runs as a boutique hotel, meaning owners enter a managed rental programme from day one — no setup, no operators to vet, no guesswork. Access to Naum Tulum, the sister community with private cenotes and cultural programming, is included. It is open. Guests are staying. Owners are earning. In a market full of promises, La Reserva already delivered.</p>
-        </section>
-        <section class="lp-sec">
-          <h2 class="lp-h">Key highlights</h2>
-          <ul class="lp-hl"><li>Featured in Architectural Digest</li><li>Co-Lab Design Office · Award-winning</li><li>8,000 m² private jungle park</li><li>Semi-Olympic pool · Organic restaurant</li><li>Hotel-managed rentals from day one</li><li>Naum Tulum cenote access included</li></ul>
-        </section>
-        <section class="lp-sec">
-          <h2 class="lp-h">Location</h2>
-          <iframe class="lp-map" src="https://www.google.com/maps?q=Region%2015%2C%20Tulum%2C%20Quintana%20Roo%2C%20Mexico&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map: Region 15"></iframe>
-          <p class="lp-map-note">Approximate area. We share the exact location when you book a viewing.</p>
-        </section>
-        <section class="lp-sec lp-why">
-          <h2 class="lp-h">Why we recommend it</h2>
-          <p class="lp-text">This is the development we show buyers who have been burned before. It is delivered, operating, and performing — with a design pedigree and press profile that commands genuine rental premiums. The 1-bedrooms are already sold out. The remaining units will not last.</p>
-        </section>
-        <section class="lp-sec">
-          <h2 class="lp-h">From our articles</h2>
-          <p class="lp-text"><a href="la-reserva-tulum-the-art-of-refusing-to-settle.html">La Reserva Tulum: The Art of Refusing to Settle</a></p>
-        </section>
-    </div>
-    <aside class="lp-side">
-      <div class="lp-agent"><img src="benjamin.jpg" alt="Benjamin Brasher"><div><div class="lp-agent-name">Benjamin Brasher</div><div class="lp-agent-role">B &amp; D Realty · Riviera Maya</div></div></div>
-      <a class="lp-btn" href="https://wa.me/529988654691?text=Hi%20Benjamin%2C%20I%27m%20interested%20in%20La%20Reserva%20%28Tulum%29.%20Could%20we%20schedule%20a%20visit%3F" target="_blank" rel="noopener">Book a viewing on WhatsApp</a>
-      <form class="lp-form" id="lp-form" onsubmit="return lpSend(event)">
-        <div class="lp-form-t">Request full information</div>
-        <input id="lp-name" placeholder="Your name" required>
-        <input id="lp-email" type="email" placeholder="Email address" required>
-        <input id="lp-phone" type="tel" placeholder="Phone / WhatsApp">
-        <textarea id="lp-msg" placeholder="Any questions, preferred visit dates, financing needs…"></textarea>
-        <button type="submit">Send Request</button>
-      </form>
-      <div class="lp-ok" id="lp-ok">Thank you — we'll be in touch shortly.</div>
-    </aside>
-  </div>
-
-  <div class="lp-photos" id="photos">
-      <img src="la-reserva-1.webp" alt="La Reserva — photo 1" loading="lazy" decoding="async">
-      <img src="la-reserva-2.webp" alt="La Reserva — photo 2" loading="lazy" decoding="async">
-      <img src="la-reserva-3.webp" alt="La Reserva — photo 3" loading="lazy" decoding="async">
-      <img src="la-reserva-4.webp" alt="La Reserva — photo 4" loading="lazy" decoding="async">
-      <img src="la-reserva-5.webp" alt="La Reserva — photo 5" loading="lazy" decoding="async">
-  </div>
 
   <div class="lp-more"><h2>More in Tulum</h2><a href="properties.html#tulum">See all Tulum →</a></div>
   <div class="pg pg-related">
@@ -315,15 +583,49 @@
   </footer>
 
   <script>
+    (function () {
+      var root = document.body; root.classList.add('js');
+      var calm = matchMedia('(prefers-reduced-motion:reduce)').matches || (navigator.connection && navigator.connection.saveData);
+      var film = document.getElementById('lx-film') || document.createElement('video'), btn = document.getElementById('lx-pause') || document.createElement('i'), has = !!film.id;
+      var tall = matchMedia('(max-width:860px)').matches;
+      function start() { if (!film.src) film.src = film.getAttribute(tall ? 'data-tall' : 'data-wide'); var p = film.play(); if (p) p.catch(function () { btn.classList.add('off'); }); btn.classList.remove('off'); }
+      if (calm || !has) btn.classList.add('off'); else start();
+      btn.addEventListener('click', function () { if (film.paused) start(); else { film.pause(); btn.classList.add('off'); } });
+      var dlg = document.getElementById('lx-dlg'), full = dlg && dlg.querySelector('video');
+      if (dlg) {
+      document.getElementById('lx-watch').addEventListener('click', function () { full.src = full.getAttribute('data-src'); dlg.showModal(); film.pause(); full.play(); });
+      dlg.querySelector('button').addEventListener('click', function () { dlg.close(); });
+      dlg.addEventListener('close', function () { full.pause(); if (!calm && !btn.classList.contains('off')) film.play(); });
+      }
+      var rv = [].slice.call(document.querySelectorAll('.lx-rv, .lx-zm')), loops = [].slice.call(document.querySelectorAll('video[data-loop]'));
+      if (!window.IntersectionObserver) { rv.forEach(function (e) { e.classList.add('in'); }); return; }
+      var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '-6%' });
+      rv.forEach(function (e) { io.observe(e); });
+      var lo = new IntersectionObserver(function (es) { es.forEach(function (e) { var v = e.target; if (e.isIntersecting) { if (!v.src) v.src = v.getAttribute('data-loop'); if (!calm) { var p = v.play(); if (p) p.catch(function () {}); } } else v.pause(); }); }, { rootMargin: '15%' });
+      loops.forEach(function (v) { lo.observe(v); });
+    })();
     function lpSend(e) {
       e.preventDefault();
       var n = document.getElementById('lp-name').value.trim(), m = document.getElementById('lp-email').value.trim();
       var p = document.getElementById('lp-phone').value.trim(), t = document.getElementById('lp-msg').value.trim();
-      var prop = "La Reserva", price = "Studios from $260,000 · 1-Beds Sold Out · 2-Beds from $550,000 · 3-Beds from $730,000–$1.3M";
+      var prop = "La Reserva", price = "From $245,000 USD · Studios to 3 Bedrooms";
       if (window.bdLead) bdLead({ source: document.title, _subject: 'New property enquiry: ' + prop, property: prop, price: price, name: n, email: m, phone: p, message: t });
       window.open('https://wa.me/529988654691?text=' + encodeURIComponent('New enquiry for ' + prop + '\nName: ' + n + '\nEmail: ' + m + (p ? '\nPhone: ' + p : '') + (t ? '\nMessage: ' + t : '')), '_blank');
       document.getElementById('lp-form').style.display = 'none';
       document.getElementById('lp-ok').style.display = 'block';
+      return false;
+    }
+    function lpBro(e) {
+      e.preventDefault();
+      var n = document.getElementById('lp-bro-name').value.trim(), m = document.getElementById('lp-bro-email').value.trim();
+      var p = document.getElementById('lp-bro-phone').value.trim();
+      var prop = "La Reserva";
+      /* the download is never held up by the lead request */
+      var a = document.createElement('a'); a.href = "/brochures/la-reserva-tulum.pdf"; if (document.documentElement.lang === 'es') { a.href = "/brochures/la-reserva-tulum-es.pdf"; document.getElementById('lp-bro-again').href = a.href; } a.download = "La-Reserva-Tulum_BD-Realty.pdf";
+      document.body.appendChild(a); a.click(); a.remove();
+      if (window.bdLead) bdLead({ source: 'Brochure download: ' + prop, _subject: 'Brochure download: ' + prop, property: prop, price: "From $245,000 USD · Studios to 3 Bedrooms", name: n, email: m, phone: p, message: 'Downloaded the ' + "La Reserva" + ' brochure' });
+      document.getElementById('lp-bro-form').style.display = 'none';
+      document.getElementById('lp-bro-ok').style.display = 'block';
       return false;
     }
   </script>

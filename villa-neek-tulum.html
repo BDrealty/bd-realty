@@ -207,7 +207,7 @@
           <input id="lp-bro-phone" type="tel" placeholder="Phone / WhatsApp" autocomplete="tel">
           <button type="submit">Get the brochure</button>
         </form>
-        <div class="lp-bro-ok" id="lp-bro-ok">Your brochure is downloading.<br><a href="/brochures/the-brutalist-estate.pdf" download="The-Brutalist-Estate_BD-Realty.pdf" target="_blank" rel="noopener">Download it again</a></div>
+        <div class="lp-bro-ok" id="lp-bro-ok">Your brochure is downloading.<br><a id="lp-bro-again" href="/brochures/the-brutalist-estate.pdf" download="The-Brutalist-Estate_BD-Realty.pdf" target="_blank" rel="noopener">Download it again</a></div>
       </div>
       <form class="lp-form" id="lp-form" onsubmit="return lpSend(event)">
         <div class="lp-form-t">Request full information</div>
@@ -339,7 +339,7 @@
       /* the download is never held up by the lead request */
       var a = document.createElement('a'); a.href = "/brochures/the-brutalist-estate.pdf"; a.download = "The-Brutalist-Estate_BD-Realty.pdf";
       document.body.appendChild(a); a.click(); a.remove();
-      if (window.bdLead) bdLead({ source: 'Brochure download: ' + prop, _subject: 'Brochure download: ' + prop, property: prop, price: "$675,000 USD · Reduced from $1,500,000 USD", name: n, email: m, phone: p, message: 'Downloaded the ' + prop + ' brochure' });
+      if (window.bdLead) bdLead({ source: 'Brochure download: ' + prop, _subject: 'Brochure download: ' + prop, property: prop, price: "$675,000 USD · Reduced from $1,500,000 USD", name: n, email: m, phone: p, message: 'Downloaded the ' + "Villa Neek" + ' brochure' });
       document.getElementById('lp-bro-form').style.display = 'none';
       document.getElementById('lp-bro-ok').style.display = 'block';
       return false;
